@@ -3,6 +3,8 @@ id: buffit.women
 title: Сила, фигура и подвижность — программы BUFF IT
 description: Подборка программ для старта, силы, изменения фигуры, спины и подвижности. Сравните содержание и найдите формат занятий под свою задачу.
 route: /women.html
+ogImage: /og/women.jpg
+ogAlt: "Сила, фигура и подвижность — программы BUFF IT"
 ---
 
 <LandingPageHero
@@ -10,7 +12,7 @@ route: /women.html
   category="Подборка по задачам"
   description="Выберите программу для спокойного старта, силовой работы, изменения фигуры, спины или подвижности. Полный каталог поможет сравнить и другие цели."
   actionLabel="Выбрать программу"
-  actionHref="/programs.html#program-list"
+  actionHref="/programs.html#programs"
   imageSrc="/landing-media/women-desktop.avif"
   imageAlt="Силовые тренировки и подвижность для женщин по системе BUFF IT"
 >
@@ -102,7 +104,7 @@ route: /women.html
   description: Выберите задачу и выполняйте подходящий план. Доступный способ занятий указан на странице конкретной программы.
   variant: format
   actionLabel: Выбрать программу
-  actionHref: /programs.html#program-list
+  actionHref: /programs.html#programs
 - eyebrow: Индивидуально
   title: Программа под ваши условия
   description: Разберём цель и условия, составим план самостоятельных занятий и один раз проверим первую неделю. Доступность и стоимость уточняются до начала.
@@ -149,7 +151,7 @@ route: /women.html
   title="Подберём маршрут под ваш график"
   description="Ответьте на короткие вопросы в боте или посмотрите доступные варианты старта."
   actionLabel="Подобрать маршрут"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_women"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="С чего начать"
   secondaryActionHref="/start.html"
 />
@@ -164,7 +166,7 @@ route: /women.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

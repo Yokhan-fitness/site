@@ -3,6 +3,8 @@ id: buffit.health
 title: Разберёмся, с чего начать с учётом здоровья — BUFF IT
 description: Обсудим ограничения и вопросы о нагрузке. Поможем понять следующий шаг и выбор врача, если вопрос выходит за рамки фитнеса.
 route: /health.html
+ogImage: /og/health.jpg
+ogAlt: "Разберёмся, с чего начать с учётом здоровья — BUFF IT"
 ---
 
 <LandingPageHero
@@ -59,7 +61,7 @@ route: /health.html
   imageSrc="/landing-media/health-energy-wide-20261020.webp"
   imageAlt="Спокойное обсуждение ограничений и следующего шага перед началом занятий"
   actionLabel="Проверить ограничения"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_health_check"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 
 <LandingCta
@@ -83,7 +85,7 @@ route: /health.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

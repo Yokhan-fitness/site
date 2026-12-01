@@ -3,6 +3,8 @@ id: buffit.programs
 title: Тренировки и программы под ваш график — BUFF IT
 description: "11 понятных 12-недельных программ в BUFF IT APP — дома, на улице и в зале: мягкий старт, здоровая спина, форма, сила и навыки на перекладине."
 route: /programs.html
+ogImage: /og/programs.jpg
+ogAlt: "Тренировки и программы под ваш график — BUFF IT"
 ---
 
 <LandingPageHero
@@ -232,7 +234,7 @@ route: /programs.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

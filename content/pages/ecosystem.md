@@ -3,6 +3,8 @@ id: buffit.ecosystem
 title: Сервисы BUFF IT — приложение, еда, видеозвонки и единый вход
 description: "Шесть сервисов BUFF IT под общим аккаунтом: приложение с тренировками, подбор привычной еды, видеоразборы, гайды и поддержка тренера."
 route: /ecosystem.html
+ogImage: /og/ecosystem.jpg
+ogAlt: "Сервисы BUFF IT — приложение, еда, видеозвонки и единый вход"
 ---
 
 <LandingPageHero
@@ -59,7 +61,7 @@ route: /ecosystem.html
   description: "Единый вход для сервисов экосистемы: заходите один раз и спокойно переключаетесь между задачами."
   variant: detail
   actionLabel: Как работает вход
-  actionHref: /account.html
+  actionHref: /app.html
 - eyebrow: База знаний
   title: Гайд и разборы
   description: Короткие практические ответы без медицинского птичьего языка — как втянуться, что делать со спиной и где не перегореть.
@@ -134,7 +136,7 @@ route: /ecosystem.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

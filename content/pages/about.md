@@ -3,6 +3,8 @@ id: buffit.about
 title: Игорь Назаров — тренер BUFF IT
 description: Игорь Назаров — тренер BUFF IT. Помогаю выстроить занятия под вашу задачу и условия, объясняю упражнения и корректирую программу по ходу тренировок.
 route: /about.html
+ogImage: /og/about.jpg
+ogAlt: "Игорь Назаров — тренер BUFF IT"
 ---
 
 <LandingPageHero
@@ -102,7 +104,7 @@ route: /about.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

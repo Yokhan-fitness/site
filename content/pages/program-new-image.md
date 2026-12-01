@@ -3,6 +3,8 @@ id: buffit.program.new.image
 title: Изменить фигуру с помощью тренировок и питания | BUFF IT
 description: Выберите приоритет: вес, силуэт, плечи, талия или ягодицы. План строится под выбранную задачу.
 route: /program-new-image.html
+ogImage: /og/program-new-image.jpg
+ogAlt: "Изменить фигуру с помощью тренировок и питания — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-new-image.html
   sectionId="program-hero"
   category="универсальный маршрут"
   description="Выберите приоритет: вес, силуэт, плечи, талия или ягодицы. План строится под выбранную задачу."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/women-desktop.avif"
   imageAlt="Работа над фигурой, силуэтом и устойчивым режимом питания BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-new-image.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Подготовь тело к новому образу»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_new_image"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-new-image.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

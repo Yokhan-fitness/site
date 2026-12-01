@@ -254,3 +254,109 @@
   document.addEventListener("click", closeFromOutside);
   document.addEventListener("keydown", closeFromEscape);
 })();
+
+(() => {
+  const quizzes = Array.from(document.querySelectorAll('[data-buffit-program-quiz="true"]'));
+  if (!quizzes.length) return;
+
+  for (const root of quizzes) {
+    const steps = Array.from(root.querySelectorAll("[data-quiz-step]"));
+    const outcomes = Array.from(root.querySelectorAll("[data-quiz-outcome]"));
+    const stepLabelEl = root.querySelector("[data-quiz-step-label]");
+    const trustLabelEl = root.querySelector("[data-quiz-trust-label]");
+    const progressEl = root.querySelector("[data-quiz-progress]");
+    const prefix = root.getAttribute("data-prefix") || "Диагностика";
+    const trustText = root.getAttribute("data-trust") || "Без телефона и почты";
+    const doneTrustText = root.getAttribute("data-done-trust") || "Контакты не запрашивались";
+    const defaultOutcome = root.getAttribute("data-default-outcome") || (outcomes[0]?.getAttribute("data-outcome-key") || "");
+    const totalSteps = steps.length;
+
+    let currentStep = 0;
+    let primaryOutcome = "";
+    const chosenByStep = new Map();
+
+    const syncSelectedClasses = () => {
+      for (const btn of root.querySelectorAll("[data-quiz-option]")) {
+        const sIdx = Number.parseInt(btn.getAttribute("data-step-index") || "0", 10);
+        const optId = btn.getAttribute("data-option-id") || "";
+        btn.classList.toggle("buffit-prog-quiz__tile--selected", chosenByStep.get(sIdx) === optId);
+      }
+    };
+
+    const showStep = (idx) => {
+      currentStep = Math.max(0, Math.min(totalSteps - 1, idx));
+      for (const el of steps) {
+        const sIdx = Number.parseInt(el.getAttribute("data-quiz-step") || "0", 10);
+        el.hidden = sIdx !== currentStep;
+      }
+      for (const el of outcomes) {
+        el.hidden = true;
+      }
+      if (stepLabelEl) stepLabelEl.textContent = `${prefix} · Шаг ${currentStep + 1} / ${totalSteps}`;
+      if (trustLabelEl) trustLabelEl.textContent = trustText;
+      if (progressEl) {
+        progressEl.style.inlineSize = `${Math.round(((currentStep + 1) / totalSteps) * 100)}%`;
+        progressEl.classList.remove("buffit-prog-quiz__progress-fill--stop");
+      }
+      syncSelectedClasses();
+    };
+
+    const showOutcome = (key) => {
+      const target = outcomes.find((el) => el.getAttribute("data-outcome-key") === key) || outcomes[0];
+      if (!target) return;
+      for (const el of steps) el.hidden = true;
+      for (const el of outcomes) el.hidden = el !== target;
+      const isStop = target.getAttribute("data-outcome-stop") === "true";
+      if (stepLabelEl) stepLabelEl.textContent = target.getAttribute("data-outcome-label") || "Готово";
+      if (trustLabelEl) trustLabelEl.textContent = doneTrustText;
+      if (progressEl) {
+        progressEl.style.inlineSize = "100%";
+        progressEl.classList.toggle("buffit-prog-quiz__progress-fill--stop", isStop);
+      }
+    };
+
+    root.addEventListener("click", (event) => {
+      const target = event.target instanceof Element ? event.target : null;
+      if (!target) return;
+
+      const optBtn = target.closest("[data-quiz-option]");
+      if (optBtn && root.contains(optBtn)) {
+        const sIdx = Number.parseInt(optBtn.getAttribute("data-step-index") || "0", 10);
+        const optId = optBtn.getAttribute("data-option-id") || "";
+        const optOutcome = optBtn.getAttribute("data-outcome-key") || "";
+        const isStop = optBtn.getAttribute("data-stop-signal") === "true";
+
+        chosenByStep.set(sIdx, optId);
+        syncSelectedClasses();
+
+        if (isStop && optOutcome) {
+          showOutcome(optOutcome);
+          return;
+        }
+        if (sIdx === 0 && optOutcome) {
+          primaryOutcome = optOutcome;
+        }
+        if (sIdx + 1 < totalSteps) {
+          showStep(sIdx + 1);
+          return;
+        }
+        const finalKey = optOutcome || primaryOutcome || defaultOutcome;
+        showOutcome(finalKey);
+        return;
+      }
+
+      if (target.closest("[data-quiz-back]")) {
+        showStep(currentStep - 1);
+        return;
+      }
+
+      if (target.closest("[data-quiz-restart]")) {
+        primaryOutcome = "";
+        chosenByStep.clear();
+        showStep(0);
+      }
+    });
+
+    showStep(0);
+  }
+})();

@@ -3,13 +3,15 @@ id: buffit.nutrition
 title: Привычная еда без жёстких запретов — BUFF IT
 description: Сначала закрепляем регулярность тренировок, затем спокойно собираем вкусный рацион под ваш график и готовый список покупок на неделю.
 route: /nutrition.html
+ogImage: /og/nutrition.jpg
+ogAlt: "Привычная еда без жёстких запретов — BUFF IT"
 ---
 
 <LandingPageHero
   sectionId="nutrition-hero"
   category="Еда без жёстких диет"
   description="Сначала налаживаем ритм движения, а питание подкручиваем постепенно — из блюд, которые вам действительно нравятся и не отнимают весь вечер у плиты."
-  actionLabel="Открыть сервис «Еда»"
+  actionLabel="Войти в «Еду» (BUFF IT ID)"
   actionHref="https://kitchen.yokhan.xyz/food/"
   imageSrc="/landing-media/food-desktop.avif"
   imageAlt="Подбор блюд, расчёт калорийности и список покупок BUFF IT FOOD"
@@ -59,7 +61,7 @@ route: /nutrition.html
   imageSrc="/landing-media/nutrition-everyday-food-20261018-r2.webp"
   imageAlt="Обычные блюда, которые легко вписываются в общий план питания"
   actionLabel="Посмотреть пример на главной"
-  actionHref="/index.html#system"
+  actionHref="/index.html#try"
 />
 
 <LandingCta
@@ -67,7 +69,7 @@ route: /nutrition.html
   eyebrow="Следующий шаг"
   title="Свяжем еду с вашими тренировками и графиком"
   description="Расскажите, что вы любите есть и сколько времени готовы тратить на кухню — подберём решение без диетной тоски."
-  actionLabel="Открыть сервис «Еда»"
+  actionLabel="Войти в «Еду» (BUFF IT ID)"
   actionHref="https://kitchen.yokhan.xyz/food/"
   secondaryActionLabel="Обсудить свой рацион"
   secondaryActionHref="https://t.me/yokhan_yokhan"
@@ -83,7 +85,7 @@ route: /nutrition.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

@@ -3,6 +3,8 @@ id: buffit.calls.access
 title: Занятия и разговор с тренером — BUFF IT
 description: Обсудите цель и формат занятий с Игорем Назаровым. CONNECT — отдельный сервис видеозвонков.
 route: /calls-access.html
+ogImage: /og/calls-access.jpg
+ogAlt: "Занятия и разговор с тренером — BUFF IT"
 ---
 
 <LandingPageHero
@@ -77,7 +79,7 @@ route: /calls-access.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

@@ -3,6 +3,8 @@ id: buffit.app
 title: BUFF IT APP — пробная тренировка и план
 description: Откройте APP, посмотрите короткую пробную тренировку или выберите готовую программу для самостоятельных занятий.
 route: /app.html
+ogImage: /og/app.jpg
+ogAlt: "BUFF IT APP — пробная тренировка и план"
 ---
 
 <LandingPageHero
@@ -77,7 +79,7 @@ route: /app.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

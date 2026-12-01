@@ -3,6 +3,8 @@ id: buffit.program.entry.fitness
 title: Начать тренироваться с нуля или после паузы | BUFF IT
 description: Освойте базовые движения и постепенно увеличивайте нагрузку с учётом подготовки и графика.
 route: /program-entry-fitness.html
+ogImage: /og/program-entry-fitness.jpg
+ogAlt: "Начать тренироваться с нуля или после паузы — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-entry-fitness.html
   sectionId="program-hero"
   category="первый шаг"
   description="Освойте базовые движения и постепенно увеличивайте нагрузку с учётом подготовки и графика."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать программу в APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey%3Fprogram%3Db6000000-0000-4000-8000-000000000001"
   imageSrc="/landing-media/header-logik-start-photo-r6.webp"
   imageAlt="Спокойное начало силовых тренировок дома или в зале по программе BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-entry-fitness.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Вход в фитнес»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_entry"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-entry-fitness.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

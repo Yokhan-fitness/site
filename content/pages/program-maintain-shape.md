@@ -3,6 +3,8 @@ id: buffit.program.maintain.shape
 title: Поддерживать форму при меняющемся графике | BUFF IT
 description: Тренировки, питание и восстановление для обычных недель, поездок и периодов высокой занятости.
 route: /program-maintain-shape.html
+ogImage: /og/program-maintain-shape.jpg
+ogAlt: "Поддерживать форму при меняющемся графике — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-maintain-shape.html
   sectionId="program-hero"
   category="удержание результата"
   description="Тренировки, питание и восстановление для обычных недель, поездок и периодов высокой занятости."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/header-programs.webp"
   imageAlt="Поддержание формы при плотном графике и поездках в системе BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-maintain-shape.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Поддержание формы»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_maintain"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-maintain-shape.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

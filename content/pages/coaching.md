@@ -3,6 +3,8 @@ id: buffit.coaching
 title: Онлайн-тренировки с Игорем Назаровым — BUFF IT
 description: Персональное ведение по видеосвязи: 2–3 раза в неделю, разовая консультация 5 000 ₽, в блоке 4 000 ₽ за тренировку (32 000 / 48 000 ₽ в месяц), цикл 12 недель.
 route: /coaching.html
+ogImage: /og/coaching.jpg
+ogAlt: "Онлайн-тренировки с Игорем Назаровым — BUFF IT"
 ---
 
 <LandingPageHero
@@ -178,7 +180,7 @@ route: /coaching.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

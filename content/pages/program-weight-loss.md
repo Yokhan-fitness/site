@@ -3,6 +3,8 @@ id: buffit.program.weight.loss
 title: Снижение веса с тренировками и питанием | BUFF IT
 description: Силовые занятия, ходьба и выполнимые изменения питания, подобранные под обычную неделю.
 route: /program-weight-loss.html
+ogImage: /og/program-weight-loss.jpg
+ogAlt: "Снижение веса с тренировками и питанием — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-weight-loss.html
   sectionId="program-hero"
   category="вес и устойчивость"
   description="Силовые занятия, ходьба и выполнимые изменения питания, подобранные под обычную неделю."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/food-desktop.avif"
   imageAlt="Сбалансированное снижение веса с силовыми тренировками, ходьбой и питанием BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-weight-loss.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Снижение веса»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_weight_loss"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-weight-loss.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

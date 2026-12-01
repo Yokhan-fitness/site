@@ -3,6 +3,8 @@ id: buffit.program.flexible.body
 title: Гибкость и подвижность для повседневных движений | BUFF IT
 description: Работа с подвижностью плеч, тазобедренных суставов и спины в дополнение к силовым занятиям.
 route: /program-flexible-body.html
+ogImage: /og/program-flexible-body.jpg
+ogAlt: "Гибкость и подвижность для повседневных движений — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-flexible-body.html
   sectionId="program-hero"
   category="легкость и мобильность"
   description="Работа с подвижностью плеч, тазобедренных суставов и спины в дополнение к силовым занятиям."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/women-desktop.avif"
   imageAlt="Работа над подвижностью плеч, спины и тазобедренных суставов в системе BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-flexible-body.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Гибкое тело»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_flexible"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-flexible-body.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

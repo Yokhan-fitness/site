@@ -3,6 +3,8 @@ id: buffit.program.athlete.body
 title: Тело атлета: сила и форма верхней части тела | BUFF IT
 description: Силовая работа для плеч, спины, рук и корпуса с постепенным увеличением нагрузки.
 route: /program-athlete-body.html
+ogImage: /og/program-athlete-body.jpg
+ogAlt: "Тело атлета: сила и форма верхней части тела — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-athlete-body.html
   sectionId="program-hero"
   category="сила и форма"
   description="Силовая работа для плеч, спины, рук и корпуса с постепенным увеличением нагрузки."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/men-desktop.avif"
   imageAlt="Тренировка верхней части тела и корпуса для программы Тело атлета BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-athlete-body.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Тело атлета»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_athlete_body"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-athlete-body.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

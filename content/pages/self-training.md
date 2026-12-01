@@ -3,6 +3,8 @@ id: buffit.self.training
 title: Индивидуальная программа тренировок онлайн | BUFF IT
 description: Индивидуальная программа для самостоятельных занятий: разбор цели и условий, план занятий и одна корректировка после первой недели. Доступность и цена уточняются до начала.
 route: /self-training.html
+ogImage: /og/self-training.jpg
+ogAlt: "Индивидуальная программа тренировок онлайн — BUFF IT"
 ---
 
 <LandingPageHero
@@ -10,7 +12,7 @@ route: /self-training.html
   category="Индивидуальная программа"
   description="Для тех, кто готов тренироваться сам, но не хочет собирать план из случайных роликов. Один раз разбираем цель, ограничения, оборудование и график, затем собираем программу под вашу задачу и условия."
   actionLabel="Запросить разбор"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_self_waitlist"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/format-solo-20261017-r19.png"
   imageAlt="Индивидуальная программа для самостоятельных тренировок"
 >
@@ -64,19 +66,19 @@ route: /self-training.html
   description: "Фиксируем, зачем нужна форма: вес, внешний вид, сила, спина, энергия, спорт или возвращение в режим."
   variant: route
   actionLabel: Запросить разбор
-  actionHref: https://t.me/YokhanGym_bot?start=buffit_self_waitlist
+  actionHref: https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey
 - eyebrow: Шаг 2
   title: Программа на ближайший цикл
   description: План занятий под вашу цель, опыт, ограничения, доступное оборудование и график.
   variant: route
   actionLabel: Запросить разбор
-  actionHref: https://t.me/YokhanGym_bot?start=buffit_self_waitlist
+  actionHref: https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey
 - eyebrow: Шаг 3
   title: Коррекция через неделю
   description: По отзывам меняем объем, сложность, упражнения или расписание, чтобы план встроился в реальную жизнь.
   variant: route
   actionLabel: Запросить разбор
-  actionHref: https://t.me/YokhanGym_bot?start=buffit_self_waitlist
+  actionHref: https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey
 ```
 
 </LandingCardSection>
@@ -112,7 +114,7 @@ route: /self-training.html
   title="Уточнить доступность индивидуального разбора"
   description="Стоимость и доступность уточняются до начала. Если нужна регулярная работа и созвоны, сравните с ведением."
   actionLabel="Запросить разбор"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_self_waitlist"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Сравнить с ведением"
   secondaryActionHref="/coaching.html"
 />
@@ -127,7 +129,7 @@ route: /self-training.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

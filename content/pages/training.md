@@ -3,6 +3,8 @@ id: buffit.training
 title: Тренировки для силы, подвижности и здоровья спины — BUFF IT
 description: Выберите программу под свою задачу. Получите план занятий, объяснения упражнений и замены под доступный инвентарь.
 route: /training.html
+ogImage: /og/training.jpg
+ogAlt: "Тренировки для силы, подвижности и здоровья спины — BUFF IT"
 ---
 
 <LandingPageHero
@@ -114,9 +116,9 @@ route: /training.html
   sectionId="training-cta"
   eyebrow="Старт"
   title="Подберите программу или формат под себя"
-  description="Посмотрите каталог из 11 программ или задайте вопросы в Telegram-боте."
+  description="Посмотрите каталог из 11 программ или пройдите подбор в BUFF IT APP."
   actionLabel="Подобрать программу"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_programs"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Подтягивания"
   secondaryActionHref="/program-pull-ups.html"
 />
@@ -131,7 +133,7 @@ route: /training.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

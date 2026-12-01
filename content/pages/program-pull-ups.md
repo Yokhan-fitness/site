@@ -3,6 +3,8 @@ id: buffit.program.pull.ups
 title: Научиться подтягиваться или увеличить число повторений | BUFF IT
 description: Тяговые упражнения, хват и контроль корпуса с переходом от доступных вариантов к более сложным.
 route: /program-pull-ups.html
+ogImage: /og/program-pull-ups.jpg
+ogAlt: "Научиться подтягиваться или увеличить число повторений — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-pull-ups.html
   sectionId="program-hero"
   category="навык силы"
   description="Если подтягиваний пока нет — путь начинается с доступных тяг. Если они уже есть — работа продолжается над техникой и числом чистых повторений."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/men-desktop.avif"
   imageAlt="Силовые тяговые прогрессии для первого подтягивания и роста повторений BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-pull-ups.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Подтягивание»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_pullups"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-pull-ups.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

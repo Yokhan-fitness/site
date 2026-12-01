@@ -3,6 +3,8 @@ id: buffit.program.power.exit
 title: Освоить выход силой на перекладине | BUFF IT
 description: Работа над тягой, переходом, корпусом и контролем движения при уже освоенной силовой базе.
 route: /program-power-exit.html
+ogImage: /og/program-power-exit.jpg
+ogAlt: "Освоить выход силой на перекладине — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-power-exit.html
   sectionId="program-hero"
   category="продвинутый навык"
   description="Работа над тягой, переходом, корпусом и контролем движения при уже освоенной силовой базе."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/men-desktop.avif"
   imageAlt="Отработка тяги, перехода и контроля корпуса для выхода силой на перекладине BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-power-exit.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Выход силы»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_power_exit"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-power-exit.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

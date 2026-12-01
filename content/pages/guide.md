@@ -3,14 +3,16 @@ id: buffit.guide
 title: Как начать тренироваться с нуля или после перерыва — BUFF IT
 description: Выберите посильный график, начните с доступной нагрузки и оцените первую неделю. Затем выберите программу или обсудите занятия.
 route: /guide.html
+ogImage: /og/guide.jpg
+ogAlt: "Как начать тренироваться с нуля или после перерыва — BUFF IT"
 ---
 
 <LandingPageHero
   sectionId="guide-hero"
   category="Первый шаг"
   description="Выберите дни и место, которые подходят вашей обычной неделе. Начните с коротких занятий и доступной нагрузки. После первой недели решите, что оставить, а что изменить."
-  actionLabel="Выбрать программу"
-  actionHref="/programs.html"
+  actionLabel="Открыть полный гайд"
+  actionHref="/guide/"
   imageSrc="/landing-media/guide-desktop.avif"
   imageAlt="Спокойное руководство для первых недель тренировок BUFF IT"
 >
@@ -144,11 +146,11 @@ route: /guide.html
   sectionId="guide-cta"
   eyebrow="Гайд новичка"
   title="Готовы к спокойной первой неделе?"
-  description="Откройте маршрут входа в фитнес или уточните свой вариант старта в Telegram-боте."
-  actionLabel="Маршрут для старта"
-  actionHref="/program-entry-fitness.html"
+  description="Откройте маршрут входа в фитнес или подберите программу в BUFF IT APP."
+  actionLabel="Открыть полный гайд"
+  actionHref="/guide/"
   secondaryActionLabel="Забрать гайд в боте"
-  secondaryActionHref="https://t.me/YokhanGym_bot?start=buffit_guide"
+  secondaryActionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 
 <LandingHomeFooter
@@ -161,7 +163,7 @@ route: /guide.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

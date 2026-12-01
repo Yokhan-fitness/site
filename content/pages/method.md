@@ -3,6 +3,8 @@ id: buffit.method
 title: Как мы составляем и меняем ваш план — BUFF IT
 description: Учитываем цель, подготовку и вашу неделю. Согласуем тренировки, питание и поддержку, затем корректируем план по занятиям и самочувствию.
 route: /method.html
+ogImage: /og/method.jpg
+ogAlt: "Как мы составляем и меняем ваш план — BUFF IT"
 ---
 
 <LandingPageHero
@@ -103,7 +105,7 @@ route: /method.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

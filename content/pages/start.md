@@ -3,6 +3,8 @@ id: buffit.start
 title: С чего начать — BUFF IT
 description: Выберите, как начать: пробная тренировка, программа или разговор с тренером.
 route: /start.html
+ogImage: /og/start.jpg
+ogAlt: "С чего начать — BUFF IT"
 ---
 
 <LandingPageHero
@@ -67,8 +69,8 @@ route: /start.html
   eyebrow="Диагностика"
   title="Обсудим подходящий вариант старта"
   description="Напишите Игорю напрямую или пройдите короткую квалификацию в боте."
-  actionLabel="Подобрать в боте"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_start"
+  actionLabel="Подобрать в приложении"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Обсудить занятия"
   secondaryActionHref="https://t.me/yokhan_yokhan"
 />
@@ -83,7 +85,7 @@ route: /start.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

@@ -3,6 +3,8 @@ id: buffit.program.glutes
 title: Силовые тренировки для ягодиц и ног | BUFF IT
 description: Приседания, наклоны, мосты и выпады: техника движений и последовательное увеличение нагрузки.
 route: /program-glutes.html
+ogImage: /og/program-glutes.jpg
+ogAlt: "Силовые тренировки для ягодиц и ног — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-glutes.html
   sectionId="program-hero"
   category="фигура и сила"
   description="Приседания, наклоны, мосты и выпады: техника движений и последовательное увеличение нагрузки."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/women-desktop.avif"
   imageAlt="Силовые тренировки для ягодиц и ног с последовательным ростом нагрузки BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-glutes.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Топ ягодицы»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_glutes"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-glutes.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

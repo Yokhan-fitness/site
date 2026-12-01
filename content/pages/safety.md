@@ -3,6 +3,8 @@ id: buffit.safety
 title: Что учесть перед первой тренировкой — BUFF IT
 description: Тренер помогает подобрать нагрузку и объясняет упражнения, но не диагностирует и не лечит. Обсудите вопросы по формату занятий напрямую.
 route: /safety.html
+ogImage: /og/safety.jpg
+ogAlt: "Что учесть перед первой тренировкой — BUFF IT"
 ---
 
 <LandingPageHero
@@ -89,7 +91,7 @@ route: /safety.html
   actionLabel="Посмотреть условия старта"
   actionHref="/health.html"
   secondaryActionLabel="Памятка в боте"
-  secondaryActionHref="https://t.me/YokhanGym_bot?start=buffit_safety_guide"
+  secondaryActionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 
 <LandingHomeFooter
@@ -102,7 +104,7 @@ route: /safety.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

@@ -3,6 +3,8 @@ id: buffit.coach
 title: Игорь Назаров — тренер для людей за компьютером | BUFF IT
 description: Игорь Назаров, персональный тренер BUFF IT: опыт, квалификация «Мастер» (333 часа), принцип работы без стыда и перегруза, переход к ведению.
 route: /coach/
+ogImage: /og/coach.jpg
+ogAlt: "Игорь Назаров — тренер для людей за компьютером — BUFF IT"
 ---
 
 <LandingPageHero
@@ -135,7 +137,7 @@ route: /coach/
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

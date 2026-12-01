@@ -24,9 +24,9 @@ YokhanFitnessLanding is a static multipage BUFF IT fitness/wellness site. Its jo
 
 - Main paid offer: 12-week online coaching, optional extension to 16 weeks.
 - Formats: 2 trainings/week + homework or 3 trainings/week.
-- Fixed coaching pricing: 26k/month and 34k/month. Do not publish future or launch pricing.
+- Fixed coaching pricing: 4 000 ₽/трен in a 12-week block — 32 000 ₽/мес (2 trainings/week + homework) and 48 000 ₽/мес (3 trainings/week). Do not publish future or launch pricing.
 - A short fit conversation clarifies the goal, schedule, constraints and format; do not market it as a temporary launch promotion.
-- Low-ticket route: one-time consultation for 5-8k with a science-based program and one correction after a week.
+- Low-ticket route: single training or one-time consultation for 5 000 ₽ with technique/constraints review and an action plan.
 
 ## Current constraints
 
@@ -38,15 +38,27 @@ YokhanFitnessLanding is a static multipage BUFF IT fitness/wellness site. Its jo
 
 ## Last scan
 
-2026-05-29
+2026-11-19
+
+## Current Architecture & Public Surfaces (2026-11)
+
+- Public domain: `https://yokhan.xyz/` (legacy `yokhanfitness.ru` redirects/aliases).
+- Connected ecosystem domains: `https://fitness.yokhan.xyz/` (APP), `https://connect.yokhan.xyz/` (video calls), `https://kitchen.yokhan.xyz/` (SmartCart / nutrition), `https://auth.yokhan.xyz/` (BUFF IT ID / Keycloak).
+- Content source of truth: 33 Markdown + YAML PageBlocks pages in `content/pages/*.md`, compiled via `../design-system/scripts/sync-landing-pages-static.mjs --site .` (`npm run build:pages`) and `sync-landing-home-static.mjs`.
+- Telegram entry: `https://t.me/YokhanGym_bot?start=buffit_bot` linked from `bot.html` and coaching routes.
+
+## OpenGraph & Link Preview Contract
+
+- Every public page (`content/pages/*.md`) must declare valid OG metadata (`ogImage`, `ogTitle`, `ogDescription`, `ogAlt`) validated by `design-system/scripts/validation/validate-og-contract.mjs`.
+- Telegram-compatible covers live in `og/*.jpg` (`1200x630`, JPEG/PNG, `<= 500 KB`), mirrored from `design-system/public/og/`, and are previewable in Storybook (`Landing / OG & Telegram Preview`).
+- Pages missing a valid `og:image` fail strict OG validation so Telegram never falls back to scraping random header/menu images.
 
 ## Public Verification
 
 Run after public deploys:
 
 ```powershell
-py -3 scripts\check-public-buffit.py --base-url https://yokhanfitness.ru/
+py -3 scripts\check-public-buffit.py --base-url https://yokhan.xyz/
 ```
 
 This verifies current customer-facing markers, rejects stale offer terms, and confirms that public `data/*.json` files are served as JSON rather than falling through to the HTML shell.
-

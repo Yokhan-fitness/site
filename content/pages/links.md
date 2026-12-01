@@ -3,6 +3,8 @@ id: buffit.links
 title: APP, CONNECT и проекты — BUFF IT
 description: Откройте пробную тренировку, видеокомнату CONNECT, готовые программы или страницу занятий с тренером.
 route: /links.html
+ogImage: /og/links.jpg
+ogAlt: "APP, CONNECT и проекты — BUFF IT"
 ---
 
 <LandingPageHero
@@ -82,7 +84,7 @@ route: /links.html
   actionLabel="Открыть CONNECT"
   actionHref="https://connect.yokhan.xyz/"
   secondaryActionLabel="Открыть бота"
-  secondaryActionHref="https://t.me/YokhanGym_bot?start=buffit_links"
+  secondaryActionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 
 <LandingHomeFooter
@@ -95,7 +97,7 @@ route: /links.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

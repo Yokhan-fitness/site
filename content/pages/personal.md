@@ -3,6 +3,8 @@ id: buffit.personal
 title: План занятий, который учитывает вашу неделю — BUFF IT
 description: Личное ведение BUFF IT помогает видеть план, прогресс, нагрузку и корректировки между тренировками.
 route: /personal.html
+ogImage: /og/personal.jpg
+ogAlt: "План занятий, который учитывает вашу неделю — BUFF IT"
 ---
 
 <LandingPageHero
@@ -72,7 +74,7 @@ route: /personal.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

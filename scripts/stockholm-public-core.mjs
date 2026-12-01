@@ -25,7 +25,7 @@ export const PUBLIC_EXTERNAL_HOSTS = new Set([
 const AUTHORED_HOMEPAGE_EXTERNAL_HOSTS = new Set([...PUBLIC_EXTERNAL_HOSTS, 'kitchen.yokhan.xyz']);
 export const PUBLIC_SCRIPTS = new Set(['js/nav-menu.js', 'js/nav-state.js', 'js/public-profile.js', 'js/buffit-landing-home.js', 'js/public-account.js', 'js/coaching-source.js']);
 export const PUBLIC_PAGE_EXCLUDES = new Set(['account.html', 'yandex_daceb2f35abb6b87.html']);
-export const RESOURCE_ROOTS = ['css/', 'js/', 'fonts/', 'assets/', 'landing-media/', 'coach/'];
+export const RESOURCE_ROOTS = ['css/', 'js/', 'fonts/', 'assets/', 'landing-media/', 'coach/', 'og/'];
 export const FORBIDDEN_PATH = /(^|\/)(?:\.env(?:\.[^/]*)?|raw|private|clients?|secrets?|\.git|\.session-cache|\.deploy)(?:\/|$)/i;
 export const FORBIDDEN_SUFFIX = /(?:\.(?:env|pem|key|p12|pfx|crt|cer|der|secret|secrets|token|credentials?|sqlite3?|db|dump|bak|backup|zip|tar|gz|7z))$/i;
 export const PUBLIC_OUTPUT_PARENT = path.resolve('C:/Users/iohan/Documents/PersonalAssistant/outputs/buffit-entry-20261010');
@@ -386,6 +386,22 @@ function routeAliases(sourcePages) {
   return routes;
 }
 
+function extractMetaImagePath(rawContent) {
+  const value = String(rawContent ?? '').trim().replaceAll('&amp;', '&');
+  if (!value) return null;
+  if (/^https?:\/\//i.test(value)) {
+    try {
+      const url = new URL(value);
+      const host = url.hostname.toLowerCase();
+      if (host !== 'yokhan.xyz' && host !== 'yokhanfitness.ru' && host !== 'www.yokhanfitness.ru') return null;
+      return url.pathname;
+    } catch {
+      return null;
+    }
+  }
+  return value;
+}
+
 function sourceLinks(html, owner, repo, pageSet, resourceSet) {
   const attrs = /\b(?:href|src|poster|action|formaction|data|srcset)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
   for (const match of html.matchAll(attrs)) {
@@ -400,6 +416,23 @@ function sourceLinks(html, owner, repo, pageSet, resourceSet) {
       if (found.sourcePath.endsWith('.js') && !PUBLIC_SCRIPTS.has(found.sourcePath)) continue;
       resourceSet.add(found.sourcePath);
     }
+  }
+  for (const match of html.matchAll(/<meta\b[^>]*>/gi)) {
+    const tag = match[0];
+    const prop = attrValue(tag, 'property')?.toLowerCase();
+    const name = attrValue(tag, 'name')?.toLowerCase();
+    const isOgImage = prop === 'og:image' || prop === 'og:image:url' || prop === 'og:image:secure_url'
+      || name === 'twitter:image' || name === 'twitter:image:src';
+    if (!isOgImage) continue;
+    const localTarget = extractMetaImagePath(attrValue(tag, 'content'));
+    if (!localTarget) continue;
+    const found = resolveSourceUrl(repo, owner, localTarget);
+    if (!found || found.sourcePath.endsWith('.html')) continue;
+    if (!RESOURCE_ROOTS.some((root) => found.sourcePath.startsWith(root))) {
+      throw new Error(`Dependency outside public roots: ${found.sourcePath}`);
+    }
+    if (found.sourcePath.endsWith('.js') && !PUBLIC_SCRIPTS.has(found.sourcePath)) continue;
+    resourceSet.add(found.sourcePath);
   }
   for (const match of html.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/gi)) {
     const found = resolveSourceUrl(repo, owner, match[1]);

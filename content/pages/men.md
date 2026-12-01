@@ -3,6 +3,8 @@ id: buffit.men
 title: Сила, форма и навыки — программы BUFF IT
 description: Подборка программ для старта, силовой работы, спины, подвижности и навыков. Все задачи доступны в общем каталоге независимо от пола.
 route: /men.html
+ogImage: /og/men.jpg
+ogAlt: "Сила, форма и навыки — программы BUFF IT"
 ---
 
 <LandingPageHero
@@ -10,7 +12,7 @@ route: /men.html
   category="Подборка по задачам"
   description="Выберите программу для старта, силовой работы, спины, подвижности или конкретного навыка. Можно тренироваться дома, в зале или на улице — по условиям выбранного плана."
   actionLabel="Выбрать программу"
-  actionHref="/programs.html#program-list"
+  actionHref="/programs.html#programs"
   imageSrc="/landing-media/men-desktop.avif"
   imageAlt="Мужчина тренируется на улице в программе BUFF IT"
 >
@@ -108,7 +110,7 @@ route: /men.html
   description: Выберите задачу и выполняйте подходящий план. Доступный способ занятий указан на странице конкретной программы.
   variant: format
   actionLabel: Выбрать программу
-  actionHref: /programs.html#program-list
+  actionHref: /programs.html#programs
 - eyebrow: Индивидуально
   title: Программа под ваши условия
   description: Разберём цель и условия, составим план самостоятельных занятий и один раз проверим первую неделю. Доступность и стоимость уточняются до начала.
@@ -155,7 +157,7 @@ route: /men.html
   title="Не уверены, с какой программы начать?"
   description="Ответьте на несколько вопросов в боте или откройте общую карту старта BUFF IT."
   actionLabel="Подобрать маршрут"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_men"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="С чего начать"
   secondaryActionHref="/start.html"
 />
@@ -170,7 +172,7 @@ route: /men.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

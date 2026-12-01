@@ -3,6 +3,8 @@ id: buffit.account
 title: BUFF IT ID — единый вход в сервисы
 description: BUFF IT ID: единый вход для SmartCart, CONNECT и следующих сервисов BUFF IT.
 route: /account.html
+ogImage: /og/account.jpg
+ogAlt: "BUFF IT ID — единый вход в сервисы"
 ---
 
 <LandingPageHero

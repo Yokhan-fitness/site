@@ -7,6 +7,7 @@
     "build:pages:only": "node ../design-system/scripts/sync-landing-pages-static.mjs --site . --only",
     "watch:pages": "node ../design-system/scripts/watch-public-site.mjs --site .",
     "build:release": "node scripts/build-stockholm-public.mjs",
-    "test:release": "node scripts/test-stockholm-public.mjs"
+    "test:release": "node scripts/test-stockholm-public.mjs",
+    "check:og": "node ../design-system/scripts/validation/validate-og-contract.mjs --strict --site ."
   }
 }

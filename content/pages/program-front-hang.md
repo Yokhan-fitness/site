@@ -3,6 +3,8 @@ id: buffit.program.front.hang
 title: Освоить передний вис | BUFF IT
 description: Подготовка корпуса, спины и хвата: от доступных положений к более сложным удержаниям.
 route: /program-front-hang.html
+ogImage: /og/program-front-hang.jpg
+ogAlt: "Освоить передний вис — BUFF IT"
 ---
 
 
@@ -10,8 +12,8 @@ route: /program-front-hang.html
   sectionId="program-hero"
   category="контроль тела"
   description="Подготовка корпуса, спины и хвата: от доступных положений к более сложным удержаниям."
-  actionLabel="Обсудить программу"
-  actionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Начать в BUFF IT APP"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   imageSrc="/landing-media/men-desktop.avif"
   imageAlt="Подготовка корпуса, спины и хвата к освоению переднего виса BUFF IT"
 >
@@ -223,9 +225,9 @@ route: /program-front-hang.html
   sectionId="program-cta"
   eyebrow="Диагностика и старт"
   title="Уточнить программу «Передний вис»"
-  description="Короткие вопросы в Telegram-боте помогут зафиксировать цель, график и ограничения перед началом занятий."
+  description="Короткий опрос в BUFF IT APP поможет зафиксировать цель, график и ограничения перед началом занятий."
   actionLabel="Пройти диагностику"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_front_hang"
+  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="Все программы"
   secondaryActionHref="/programs.html"
 />
@@ -240,7 +242,7 @@ route: /program-front-hang.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером

@@ -3,6 +3,8 @@ id: buffit.bot
 title: Подбор программы и старта — BUFF IT
 description: Бот уточнит вашу цель, опыт и условия для занятий, а затем предложит программу или способ обсудить формат с тренером.
 route: /bot.html
+ogImage: /og/bot.jpg
+ogAlt: "Подбор программы и старта — BUFF IT"
 ---
 
 <LandingPageHero
@@ -125,7 +127,7 @@ route: /bot.html
   label: Тренировки
   links:
     - id: programs
-      label: Тренировки
+      label: Все программы
       actionRef: programs
     - id: coaching
       label: Занятия с тренером
