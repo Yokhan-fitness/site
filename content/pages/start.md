@@ -42,18 +42,18 @@ ogAlt: "С чего начать — BUFF IT"
   variant: route
   actionLabel: Открыть пробную тренировку
   actionHref: https://fitness.yokhan.xyz/train/guest
-- eyebrow: Самостоятельно
-  title: Выбрать программу
-  description: "Посмотрите программы по цели и месту занятий: дома, в зале или на улице."
+- eyebrow: Самостоятельно · 1 990 ₽/мес
+  title: Fitness Pass и программы
+  description: "Пошаговые программы для дома, зала и улицы, питание и список покупок. 7 дней пробно, затем 1 990 ₽/мес."
   variant: route
-  actionLabel: Посмотреть программы
-  actionHref: /programs.html
+  actionLabel: Оформить Fitness Pass
+  actionHref: https://fitness.yokhan.xyz/store?offer=fitness-pass-monthly-rub
 - eyebrow: С тренером
   title: Обсудить занятия
-  description: Два онлайн-занятия в неделю и домашнее задание — 32 000 ₽/мес (4 000 ₽ за тренировку). Три онлайн-занятия — 48 000 ₽/мес. Разовая консультация — 5 000 ₽. Старт — после разговора.
+  description: Два онлайн-занятия в неделю и домашнее задание — 32 000 ₽/мес (4 000 ₽ за тренировку). Три онлайн-занятия — 48 000 ₽/мес. Разовая консультация — 5 000 ₽.
   variant: offer
-  actionLabel: Посмотреть форматы и цены
-  actionHref: /coaching.html
+  actionLabel: Записаться на вводный созвон
+  actionHref: https://fitness.yokhan.xyz/onboarding/personal-survey
 - eyebrow: Перед началом
   title: План для новичка
   description: Начните с посильного графика, доступной нагрузки и оценки первой недели.
@@ -66,12 +66,12 @@ ogAlt: "С чего начать — BUFF IT"
 
 <LandingCta
   sectionId="start-cta"
-  eyebrow="Диагностика"
+  eyebrow="Вводный созвон"
   title="Обсудим подходящий вариант старта"
-  description="Напишите Игорю напрямую или пройдите короткую квалификацию в боте."
-  actionLabel="Подобрать в приложении"
-  actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
-  secondaryActionLabel="Обсудить занятия"
+  description="Запишитесь на короткий вводный созвон прямо в браузере — подберём формат под график, цель и ограничения. Или напишите Игорю в Telegram."
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
+  secondaryActionLabel="Написать Игорю в Telegram"
   secondaryActionHref="https://t.me/yokhan_yokhan"
 />
 

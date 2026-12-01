@@ -10,8 +10,8 @@ ogAlt: "Онлайн-тренировки с Игорем Назаровым —
 <LandingPageHero
   category="Онлайн-занятия с тренером"
   description="Два или три онлайн-занятия в неделю в BUFF IT CONNECT, правки техники в прямом эфире и спокойный план на 12 недель под ваш рабочий график."
-  actionLabel="Форматы и цены"
-  actionHref="#formats"
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
   imageSrc="/landing-media/coaching-hero-cutout-20261113.webp"
   imageAlt="Игорь Назаров показывает технику и план занятия по видеосвязи"
   sectionId="coaching-hero"
@@ -72,16 +72,22 @@ ogAlt: "Онлайн-тренировки с Игорем Назаровым —
   description: "Одна встреча по видеосвязи: разобрать технику, оценить ограничения и собрать план действий под ваш график."
   meta: 5 000 ₽
   variant: offer
+  actionLabel: Оплатить онлайн
+  actionHref: https://fitness.yokhan.xyz/store?offer=coaching-single-rub
 - eyebrow: 2 тренировки в неделю + задание
   title: Когда неделя плотная
   description: Две онлайн-тренировки с Игорем по 4 000 ₽ за занятие, самостоятельное задание между ними, личный Telegram-чат и корректировки.
   meta: 32 000 ₽/мес · 4 000 ₽/трен
   variant: offer
+  actionLabel: Оплатить онлайн
+  actionHref: https://fitness.yokhan.xyz/store?offer=coaching-personal-8-rub
 - eyebrow: 3 тренировки в неделю
   title: Когда нужен более плотный ритм
   description: Три онлайн-тренировки с Игорем по 4 000 ₽ за занятие, личный Telegram-чат и регулярные корректировки нагрузки.
   meta: 48 000 ₽/мес · 4 000 ₽/трен
   variant: offer
+  actionLabel: Оплатить онлайн
+  actionHref: https://fitness.yokhan.xyz/store?offer=coaching-personal-12-rub
 ```
 
 </LandingCardSection>
@@ -163,11 +169,11 @@ ogAlt: "Онлайн-тренировки с Игорем Назаровым —
   sectionId="start-coaching"
   eyebrow="Подходит ли вам"
   title="Обсудим цель и расписание"
-  description="Формат подходит, если у вас есть цель, но график, прошлый опыт или ограничения мешают удерживать план самостоятельно. Напишите, где и когда вам удобно заниматься — согласуем формат и дату старта."
-  actionLabel="Обсудить мою ситуацию"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_coaching"
-  secondaryActionLabel="Вернуться к странице Игоря"
-  secondaryActionHref="/coach/"
+  description="Выберите удобное время для вводного созвона прямо в браузере — обсудим цель, ограничения, формат и дату старта. Если удобнее спросить текстом, напишите Игорю в Telegram."
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
+  secondaryActionLabel="Написать Игорю в Telegram"
+  secondaryActionHref="https://t.me/yokhan_yokhan"
 />
 
 <LandingHomeFooter

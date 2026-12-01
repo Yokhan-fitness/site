@@ -1,28 +1,42 @@
 {
-  "updated": "2026-07-12",
-  "purpose": "Map every meaningful BUFF IT site CTA to funnel stage, Telegram start parameter, lead intent, and expected post-bot route.",
+  "updated": "2026-12-01",
+  "purpose": "Map every meaningful BUFF IT site CTA to funnel stage, web-first destination, lead intent, and optional Telegram path.",
   "trackingRules": [
-    "Every external bot CTA must use a unique startParam when the page intent differs.",
-    "Program pages use program-catalog start params as the canonical source.",
-    "Personal Telegram links are for warm/context-heavy leads; they do not replace bot diagnostics.",
+    "Web traffic on yokhan.xyz uses browser-native actions first (guest trial, Fitness Pass store, personal-survey call booking, direct coaching checkout) and is never forced into @YokhanGym_bot.",
+    "Personal Telegram (@yokhan_yokhan) is an optional secondary channel for warm/context-heavy questions.",
     "Guide/channel links are not failure paths; they keep not-ready users inside the warm orbit.",
     "Health and safety routes must avoid sales pressure when red flags are present."
   ],
   "primaryDestinations": [
     {
-      "id": "site-start",
-      "url": "start.html",
-      "job": "decision bridge before bot or direct contact"
+      "id": "web-guest-trial",
+      "url": "https://fitness.yokhan.xyz/train/guest",
+      "job": "2-click browser guest workout without registration"
     },
     {
-      "id": "telegram-bot",
-      "url": "https://t.me/YokhanGym_bot",
-      "job": "diagnostics, source capture, route recommendation"
+      "id": "web-store-fitness-pass",
+      "url": "https://fitness.yokhan.xyz/store?offer=fitness-pass-monthly-rub",
+      "job": "self-training Fitness Pass checkout (1 990 ₽/мес, 7-day trial)"
+    },
+    {
+      "id": "web-personal-survey",
+      "url": "https://fitness.yokhan.xyz/onboarding/personal-survey",
+      "job": "browser-native coaching intake and intro call slot booking"
+    },
+    {
+      "id": "web-store-coaching",
+      "url": "https://fitness.yokhan.xyz/store",
+      "job": "direct online coaching checkout (5 000 ₽ / 32 000 ₽ / 48 000 ₽)"
+    },
+    {
+      "id": "site-start",
+      "url": "start.html",
+      "job": "decision bridge for choosing guest trial, Fitness Pass, or coaching"
     },
     {
       "id": "telegram-personal",
       "url": "https://t.me/yokhan_yokhan",
-      "job": "human trust, questions, consult and close"
+      "job": "optional direct human contact"
     },
     {
       "id": "telegram-channel",
@@ -221,15 +235,19 @@
     {
       "id": "coaching-diagnostics",
       "page": "coaching.html",
-      "label": "Обсудить мою ситуацию",
-      "href": "https://t.me/YokhanGym_bot?start=buffit_coaching",
-      "startParam": "buffit_coaching",
-      "organicHref": "https://t.me/YokhanGym_bot?start=buffit_coaching_seo",
-      "organicStartParam": "buffit_coaching_seo",
+      "label": "Записаться на вводный созвон",
+      "href": "https://fitness.yokhan.xyz/onboarding/personal-survey",
+      "startParam": null,
+      "checkoutOffers": [
+        "https://fitness.yokhan.xyz/store?offer=coaching-single-rub",
+        "https://fitness.yokhan.xyz/store?offer=coaching-personal-8-rub",
+        "https://fitness.yokhan.xyz/store?offer=coaching-personal-12-rub"
+      ],
+      "secondaryHref": "https://t.me/yokhan_yokhan",
       "funnelStage": "qualification",
       "segment": "coach-led-interest",
-      "intent": "request coach-led route selection",
-      "destination": "telegram-bot"
+      "intent": "book browser intro call or pay online directly",
+      "destination": "web-personal-survey"
     },
     {
       "id": "men-diagnostics",
@@ -459,10 +477,10 @@
     {
       "result": "diy-budget",
       "userState": "wants structure, but not full coach-led support",
-      "next": "one-time consultation 5-8k + beginner guide fallback",
+      "next": "Fitness Pass 1 990 ₽/мес (7-day trial) or one-time consultation 5 000 ₽ + beginner guide fallback",
       "page": "self-training.html",
-      "recommendedMessage": "Если хочется самому и дешевле, предложить разовую консультацию за 5–8к: цель, ограничения, научно обоснованная тренировочная программа и одна коррекция через неделю по отзывам. Это не ведение, а аккуратный старт без случайной программы.",
-      "sitePromise": "buy one-time structure without full coaching",
+      "recommendedMessage": "Если хочется самому и в своём темпе: Fitness Pass за 1 990 ₽/мес (7 дней пробно) или разовая консультация за 5 000 ₽ — цель, ограничения, научно обоснованная программа и одна коррекция через неделю по отзывам.",
+      "sitePromise": "start self-guided training or buy one-time structure without full coaching",
       "pageSection": "self-training.html[data-outcome=\"diy-budget\"]",
       "proofBlocks": [
         "program under real conditions",
@@ -505,7 +523,7 @@
   "unresolvedInputs": [
     "First readiness classifier is implemented after the selector; deeper multi-question route diagnostics and proof assets still need implementation.",
     "Real proof assets and screenshots are still missing for APP, CALLS, FOOD, GUIDE, HEALTH and client cases.",
-    "Self-training subscription remains a later product; current budget lane can show the one-time 5–8k consultation."
+    "Self-training Fitness Pass is 1 990 ₽/мес (7-day trial); one-time consultation is 5 000 ₽."
   ],
   "botImplementation": {
     "repo": "../YokhanGymBot",
@@ -531,7 +549,7 @@
     ],
     "currentGap": "site content has the main product ladder and six outcome routes; next gap is proof assets, screenshots, and client cases for each route.",
     "siteRouteLinks": "high-level site sources, program sources, service sources, and one-time consultation sources are covered by the bot as buffit_* starts.",
-    "readinessLayer": "br_clarify opens hot-fit, warm-fit, not-ready, diy-budget, medical-red-flag, and food-barrier choices; diy-budget now offers one-time 5–8k consultation instead of waitlist; live smoke confirmed weight route -> br_clarify -> br_ready_food -> nutrition.html",
+    "readinessLayer": "br_clarify opens hot-fit, warm-fit, not-ready, diy-budget, medical-red-flag, and food-barrier choices; diy-budget offers Fitness Pass 1 990 ₽/мес or one-time 5 000 ₽ consultation instead of waitlist; live smoke confirmed weight route -> br_clarify -> br_ready_food -> nutrition.html",
     "siteOutcomeLayer": "start.html and bot.html show all six readiness outcomes; target pages now include matching data-outcome sections for hot-fit, warm-fit, not-ready, diy-budget, medical-red-flag, and food-barrier."
   }
 }

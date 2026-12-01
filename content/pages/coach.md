@@ -39,10 +39,10 @@ ogAlt: "Игорь Назаров — тренер для людей за ком
   imageSrc="/landing-media/igor-author-portrait-20261005-r15.webp"
   mobileImageSrc="/landing-media/trainer-proof-mobile.avif"
   imageAlt="Портрет Игоря Назарова, тренера BUFF IT"
-  actionLabel="Смотреть ведение и цены"
-  actionHref="/coaching.html?from=coach"
-  secondaryActionLabel="Написать в Telegram"
-  secondaryActionHref="https://t.me/yokhan_yokhan"
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
+  secondaryActionLabel="Форматы и цены"
+  secondaryActionHref="/coaching.html?from=coach"
 >
 
 ```yaml paragraphs
@@ -120,11 +120,11 @@ ogAlt: "Игорь Назаров — тренер для людей за ком
   sectionId="coach-contact"
   eyebrow="Следующий шаг"
   title="Обсудить задачу с Игорем"
-  description="Расскажите в двух словах о графике, цели и вопросах по телу — подберём разовую консультацию (5 000 ₽), ведение с тренером или программу."
-  actionLabel="Написать @yokhan_yokhan"
-  actionHref="https://t.me/yokhan_yokhan"
-  secondaryActionLabel="Форматы и цены"
-  secondaryActionHref="/coaching.html?from=coach"
+  description="Запишитесь на короткий вводный созвон прямо в браузере — подберём разовую встречу (5 000 ₽), ведение с тренером (32 000 / 48 000 ₽/мес) или программу. Или напишите Игорю в Telegram."
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
+  secondaryActionLabel="Написать Игорю в Telegram"
+  secondaryActionHref="https://t.me/yokhan_yokhan"
 />
 
 <LandingHomeFooter

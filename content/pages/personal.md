@@ -57,10 +57,10 @@ ogAlt: "План занятий, который учитывает вашу не
   sectionId="personal-cta"
   eyebrow="Старт"
   title="Выбрать программу и формат ведения"
-  description="Занятия проходят 2 раза с домашним заданием или 3 раза в неделю в рамках 12-недельного цикла."
-  actionLabel="Выбрать программу"
-  actionHref="https://t.me/YokhanGym_bot?start=buffit_coach"
-  secondaryActionLabel="Смотреть ведение"
+  description="Занятия проходят 2 раза с домашним заданием (32 000 ₽/мес) или 3 раза в неделю (48 000 ₽/мес) в рамках 12-недельного цикла — 4 000 ₽ за тренировку. Разовая встреча — 5 000 ₽."
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
+  secondaryActionLabel="Форматы и оплата онлайн"
   secondaryActionHref="/coaching.html"
 />
 

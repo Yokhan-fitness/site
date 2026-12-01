@@ -8,8 +8,8 @@
     "storyId": "buff-it-design-system-07-screens-public-web-landing-home--desktop-public-home",
     "viewport": "responsive",
     "contentPath": "content/pages/home.md",
-    "contentSha256": "53d3fc448256f2075126ccd725b1528973719ecb2c1d2675f99236f64c4781bc",
-    "contentDigest": "e3704da2d0194594bec278ea375dcee76043ff1fe611a5c352ea955508b4d92b"
+    "contentSha256": "1a0263b665f2745c5edf90268b53953f8505deb43f9d92ff383ff23348fe7bb6",
+    "contentDigest": "1e9233582ea3bcde14348df549d7178546ecc05a5e691bc302622fd135dc3253"
   },
   "pageSignature": [
     "site-header",
@@ -24,15 +24,15 @@
     "landing-cta",
     "landing-footer"
   ],
-  "pageModelDigest": "c2c580848bc9ff3a7d533fc956241a596e4a8f011f393cce223eb5b614cebc0f",
+  "pageModelDigest": "563333271a5c47ee6960493ac283cf6edd636378b4979baa16f95ea2d113963b",
   "pins": {
-    "source": "53d3fc448256f2075126ccd725b1528973719ecb2c1d2675f99236f64c4781bc",
+    "source": "1a0263b665f2745c5edf90268b53953f8505deb43f9d92ff383ff23348fe7bb6",
     "parser": "07c144b059ec0c06ef7a9b77c4c8d0129aa2c0998bf4ce99d6b404d4737b1d3c",
     "compiler": "fbf46b4a7db143e8079c28c629411b0788b1b22b13d9a96b5307f3f2eee34ccf",
     "schema": "f3f46b0a320c197ec83a9889382b3cb9422a2f3538225d9b827df744bd1d62bd",
     "registry": "d72219a8608ca27edb402a29422be875b5b84c6f6830581b7b1634160c10a972",
-    "renderer": "4de071606e9704ff6715d4fc8f26a42304f1d30a1e2894bb9c5eb195cdcdcc8f",
-    "tokens": "4a7b48dc406ce217f8377d749e428348a153682bff4469b8a91f99b9010bd127",
+    "renderer": "e1892b453bca396e1116644f169ad4ccfeeb082d38f7aca713d0731cc6405e60",
+    "tokens": "0e4c5bbdb56eb9dd85d782d0c164163d36daf197319e635a56e71b35c2d443e2",
     "fonts": "a7c5b28c04d446d8b3c4dce1179052f7d8691582e3ede2452a323fd3eb13b35f",
     "media": "21179deb705eeb97452a27904515ab1bbd5572a3c5d98c695eae9745175441f5"
   },
@@ -173,7 +173,7 @@
   },
   "files": {
     "contracts/landing-component-manifest.json": "d0605f6a37a81f64fd5f0386b16d7272391229197bfe1a319b3691673c3bd298",
-    "css/buffit-home-markdown-5MT4QWDA.css": "9b4d7e7de414b6da3cd358ee0396a56a8f8e49fdbad357f1f0e0a5ac43a1b39a",
+    "css/buffit-home-markdown-YPZZSAND.css": "fb3320678d1eb92c77e9639de53b84fc8a212c3d6f6eea78009d9ea50e1c6a7f",
     "css/buffit-home-markdown-assets/GolosText-VariableFont_wght-S7LBF6QO.woff2": "29136cba0ecfd873f00e3b74cfe42752bec885fcd2bb37057e54a04bbb95a2e6",
     "css/buffit-home-markdown-assets/JetBrainsMono-Variable-HRHL2RUW.woff2": "5aa942a02644c9be88d400effae0d668b8bbd8b4bae14da2e60da3f45d3a34df",
     "css/buffit-home-markdown-assets/Manrope-Variable-CEZQADTG.woff2": "b8e2c1617018ec641f053386478f7b0065a7c0127558bacf7ebe355f8b7e580e",
@@ -194,8 +194,8 @@
     "css/buffit-home-markdown-assets/glaze-success-right-v5-PB2N2LMJ.webp": "5e2371b6117e100297d5ed1c8e29d82239457e48ad4773147bab7307f5196207",
     "css/buffit-home-markdown-assets/material-grain-7HQ5SXFB.svg": "b3c9a2dd7a9fedc9feaede524c0f062c8126e622704efe786b2bb476ad3d69c9",
     "css/buffit-home-markdown-assets/media-overlay-noise-AK43VYQO.png": "a16b0f4cf32425db9a663cdb38334366dc0cb4457d009cb3a87ef17d3052211e",
-    "index.html": "259ab696da3480d2436ef2e68f0f1f47280e3aa4907b1861495f5aaee68e6297",
-    "js/buffit-landing-home-markdown-N7M3FOE5.js": "425743c07dcc28c468c1a5daf4ad533800bcff48d27b394ea4bd30263c3134bf",
+    "index.html": "d17903726632ca4667c09e3f848307817cfdfb0d0222e7061dc9a7c4642d16a7",
+    "js/buffit-landing-home-markdown-ACA46S6W.js": "9a960041bb1f27bf22583744b11894cb29d37a1f8cc401185e78b1e66f6a2630",
     "landing-media/app-guest-intro-20261011.png": "f5fcc98859c69170e7d6e838b7dd9ff7b666362fc7eba033ee014480f238291c",
     "landing-media/changes-consultations-photo-20261016-r12.webp": "e3fe92ae11fc9a4289d56481d2cb948dabcd8ded0f0a9547b3d34d866bd8e058",
     "landing-media/changes-consultations-ui-20261016-r12.png": "48b6bdb6fab5d2e6aea2f1bb95fc9a8baf9ce4499dd56881a3ace36679691647",
@@ -251,11 +251,11 @@
   },
   "outputs": {
     "componentManifestSha256": "d0605f6a37a81f64fd5f0386b16d7272391229197bfe1a319b3691673c3bd298",
-    "indexSha256": "259ab696da3480d2436ef2e68f0f1f47280e3aa4907b1861495f5aaee68e6297",
-    "runtimeScript": "js/buffit-landing-home-markdown-N7M3FOE5.js",
-    "runtimeScriptSha256": "425743c07dcc28c468c1a5daf4ad533800bcff48d27b394ea4bd30263c3134bf",
-    "stylesheet": "css/buffit-home-markdown-5MT4QWDA.css",
-    "stylesheetSha256": "9b4d7e7de414b6da3cd358ee0396a56a8f8e49fdbad357f1f0e0a5ac43a1b39a",
+    "indexSha256": "d17903726632ca4667c09e3f848307817cfdfb0d0222e7061dc9a7c4642d16a7",
+    "runtimeScript": "js/buffit-landing-home-markdown-ACA46S6W.js",
+    "runtimeScriptSha256": "9a960041bb1f27bf22583744b11894cb29d37a1f8cc401185e78b1e66f6a2630",
+    "stylesheet": "css/buffit-home-markdown-YPZZSAND.css",
+    "stylesheetSha256": "fb3320678d1eb92c77e9639de53b84fc8a212c3d6f6eea78009d9ea50e1c6a7f",
     "stylesheetAssets": [
       {
         "path": "css/buffit-home-markdown-assets/GolosText-VariableFont_wght-S7LBF6QO.woff2",
@@ -485,7 +485,7 @@
     "src/css/landing-home-training.css": "00249d99f8b05121909c46724679c6ec3dec42e28f611eb1a3ca6c8f36a7b3d0",
     "src/css/landing-layouts.css": "ba0ef6fff89a5e497ea8963645c77d52c1aa20cbe6912b034f89a63ff6e1c78e",
     "src/css/landing-media.css": "2472fea53b780aa28403da3b60f9d943a22b8b8ce1855369f268def1ddb6bfd2",
-    "src/css/landing-program-editorial.css": "bf480b09ac158d0039f9540f3ca834225df0f0f48e1f8ceaa1d3dda29f2c7e75",
+    "src/css/landing-program-editorial.css": "f25fb4d05a79d963537e8e1367965d66247fba705bca2e5a73b20beb0360bf34",
     "src/css/landing-programs-catalog.css": "3dc4912f72b589bce7178a16b818d1428c6b33c690128d3bb5a5f9423dab84c1",
     "src/css/landing-proof-grid.css": "05a692e9d34c9301951c20c8ee6a8066f2602deae11d879930bac5867d20cbbe",
     "src/css/landing-rails.css": "ed30dd00d73fcb4078e22c4272dd4bee6d5c329e3c9fcd93733d80c3c7b70c96",
@@ -557,7 +557,7 @@
     "src/react/landing-home-cases.tsx": "abbb165478090147864ab5d053ce13d7cc02b9d978d305059c45e582a605d28d",
     "src/react/landing-home-changes.tsx": "c40212a8d52fe2ea6538532d40674aee0c1a665c90eb6b009c06088a7692bf6e",
     "src/react/landing-home-coach.tsx": "924155e93fb41e16e2fc42fbd8253faead151837eb50a367cf969e78fc6d9154",
-    "src/react/landing-home-content.ts": "72557fbc84a55bcd8e7c109a198b38b3c03c045cbec60be6a94536e5a98b60a1",
+    "src/react/landing-home-content.ts": "0d9bacde6ac568cd4cae170382cb6e75a8d68e4422397eafcd7ffd38fa80b36d",
     "src/react/landing-home-faq.tsx": "cc5953d087e4ffdb7ce852d1939695a734ab9836163f7da5af4eb1d1c26398c6",
     "src/react/landing-home-formats.tsx": "dbe4c95df303017eb4feb72dab89d97773e26eebc3eaf83c66d05c5afdb3dcc0",
     "src/react/landing-home-hero.tsx": "7c95a15389e1cbf1b51c7d48d6591e6820e3893ab9f3422b17e94d168680efc7",
@@ -580,7 +580,7 @@
     "src/react/open-icons.tsx": "73bb465b72d2a596116b5d51ff29c67d7ed390f95ca32b6308a8a5696a163152",
     "src/react/page-blocks-renderer.tsx": "0d694297af1f2a3ee6f40d343819c4b7716e5bd92a820e17d5fbea728194758f",
     "src/react/page-blocks/landing-home-changes-block.tsx": "753ccd6143ab26e96f4e8b56c7953db320779cf8f124c2928f7ee0b25304ad65",
-    "src/react/page-blocks/landing-home-editorial-formats-block.tsx": "34a7fad1ebaaadb3450264ab24d23770a1f68f12a729a20138808b52e4ef6796",
+    "src/react/page-blocks/landing-home-editorial-formats-block.tsx": "961278e2ae00ee314a9120dad159d0beead6be8aaa499e65a0699c74c6c00821",
     "src/react/page-blocks/landing-home-hero-block.tsx": "a9c82cee2f7054530e8ca27c4c8ad37e189681e5db6e670147492230dc7865d7",
     "src/react/page-blocks/landing-home-interactive-showcase-block.tsx": "4169048d6d6d7dd660cfe9caeaed7724b2996caea26dda165bc1d5ee5b61f33e",
     "src/react/page-blocks/landing-home-remaining-blocks.tsx": "ce9f906447d886b8237ff108db13aa18e1582634eabd088b2ea7396ad6a803d6",
@@ -617,6 +617,6 @@
     "public/landing-media/service-icons/20261021-layered-r29/light/newbie.png": "38fefa7b255c5c4a1144b029e362bcb55ef7583b901a6c6441686a4d94b30800",
     "public/landing-media/service-icons/20261024-fitness-admin/dark/fitness.webp": "6169b138b66b3497bdbeab997733590a587700b9ede8faef61c17a41c56aab60",
     "public/landing-media/service-icons/20261024-fitness-admin/light/fitness.webp": "26098913cad0d819dfb4404e092a40fe5b118ad2df5e708753ddf8d8d01ab405",
-    "content/pages/home.md": "53d3fc448256f2075126ccd725b1528973719ecb2c1d2675f99236f64c4781bc"
+    "content/pages/home.md": "1a0263b665f2745c5edf90268b53953f8505deb43f9d92ff383ff23348fe7bb6"
   }
 }

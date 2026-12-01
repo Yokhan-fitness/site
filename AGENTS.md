@@ -173,7 +173,7 @@ the shared rules. Template version: 6.1.1.
 
 ## Landing project constraints
 
-The product goal and current work live in `tasks/current.md`. Preserve the accepted acquisition path `/coach/ → /coaching.html → buffit_coaching`, fixed coaching prices 26 000/34 000 ₽ per month, and the shared CSS/component system.
+The product goal and current work live in `tasks/current.md`. Preserve the web-first acquisition path `/coach/ → /coaching.html → https://fitness.yokhan.xyz/onboarding/personal-survey` (with direct web checkout on `fitness.yokhan.xyz/store`), canonical coaching prices `32 000 / 48 000 ₽` per month (`4 000 ₽/session` in 12-week block; single session `5 000 ₽`; Fitness Pass `1 990 ₽/month`), and the shared CSS/component system.
 
 ## Raster image production
 
