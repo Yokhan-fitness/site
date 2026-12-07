@@ -73,15 +73,15 @@ ogAlt: "Всё здоровое питание в одном приложени�
 </ProgramBenefitsTrack>
 
 <LandingMediaFeature
-  sectionId="nutrition-smartcart"
-  eyebrow="SmartCart · Умная корзина"
+  sectionId="nutrition-cart"
+  eyebrow="Список покупок · Умная корзина"
   title="Список в магазин, который бережёт бюджет и сам добирает белок"
   description="Сразу видна сумма покупки до кассы и запас по бюджету. В магазине отмечаете купленное прямо в чек-листе и в один клик переносите продукты в запасы кухни — а блок улучшений предлагает спокойные замены вроде греческого йогурта вместо обычного (+14 г белка за ту же цену)."
   align="copy-left"
   aspect="feature"
   imageSrc="/landing-media/food-smartcart-iphone-cutout-20261203.webp"
   mobileImageSrc="/landing-media/food-smartcart-iphone-cutout-20261203.webp"
-  imageAlt="Экран умной корзины SmartCart на iPhone: бюджет, белок на неделю, улучшение продуктов и чек-лист магазина"
+  imageAlt="Экран списка покупок в приложении «Еда» на iPhone: бюджет, белок на неделю, улучшение продуктов и чек-лист магазина"
 />
 
 <LandingMediaFeature

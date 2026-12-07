@@ -1,7 +1,7 @@
 ---
 id: buffit.account
 title: BUFF IT ID — единый вход в сервисы
-description: BUFF IT ID на auth.yokhan.xyz: единый вход для Fitness APP, SmartCart, CONNECT, Coach, Day Flow и сервисов BUFF IT.
+description: BUFF IT ID на auth.yokhan.xyz: единый вход для Fitness APP, «Еды», CONNECT, Coach, Day Flow и сервисов BUFF IT.
 route: /account.html
 ogImage: /og/account.jpg
 ogAlt: "BUFF IT ID — единый вход в сервисы"
@@ -24,7 +24,7 @@ ogAlt: "BUFF IT ID — единый вход в сервисы"
 
 ```yaml supportLines
 - Вход один раз через BUFF IT ID на auth.yokhan.xyz — без повторного пароля в подключённых сервисах.
-- Fitness APP, SmartCart, CONNECT, Coach и Day Flow используют общую сессию.
+- Fitness APP, «Еда», CONNECT, Coach и Day Flow используют общую сессию.
 ```
 
 </LandingPageHero>
@@ -44,11 +44,11 @@ ogAlt: "BUFF IT ID — единый вход в сервисы"
   variant: route
   actionLabel: Открыть Fitness APP
   actionHref: https://fitness.yokhan.xyz/home
-- eyebrow: FOOD / SmartCart
+- eyebrow: BUFF IT · ЕДА
   title: Питание и корзина
   description: Меню на неделю и общий список продуктов. Использует тот же BUFF IT ID.
   variant: route
-  actionLabel: Открыть SmartCart
+  actionLabel: Открыть «Еду»
   actionHref: https://kitchen.yokhan.xyz/
 - eyebrow: CONNECT
   title: Созвоны и разборы
@@ -92,7 +92,7 @@ ogAlt: "BUFF IT ID — единый вход в сервисы"
   variant: detail
 - eyebrow: "02"
   title: Открыть нужный сервис
-  description: Fitness APP, SmartCart, CONNECT, Coach и Day Flow видят активную сессию в браузере и входят без новой формы.
+  description: Fitness APP, «Еда», CONNECT, Coach и Day Flow видят активную сессию в браузере и входят без новой формы.
   variant: detail
 - eyebrow: "03"
   title: Управлять профилем в одном месте
