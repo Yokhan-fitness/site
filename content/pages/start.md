@@ -43,10 +43,10 @@ ogAlt: "С чего начать — BUFF IT"
   actionLabel: Открыть пробную тренировку
   actionHref: https://fitness.yokhan.xyz/train/guest
 - eyebrow: Самостоятельно · 1 990 ₽/мес
-  title: Fitness Pass и программы
-  description: "Пошаговые программы для дома, зала и улицы, питание и список покупок. 7 дней пробно, затем 1 990 ₽/мес."
+  title: BUFF IT Premium и программы
+  description: "Пошаговые программы для дома, зала и улицы, питание и список покупок. 7 дней пробно, затем BUFF IT Premium (1 990 ₽/мес)."
   variant: route
-  actionLabel: Оформить Fitness Pass
+  actionLabel: Оформить BUFF IT Premium
   actionHref: https://fitness.yokhan.xyz/store?offer=fitness-pass-monthly-rub
 - eyebrow: С тренером
   title: Обсудить занятия

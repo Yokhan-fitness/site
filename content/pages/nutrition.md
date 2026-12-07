@@ -1,78 +1,110 @@
 ---
 id: buffit.nutrition
-title: Привычная еда без жёстких запретов — BUFF IT
-description: Сначала закрепляем регулярность тренировок, затем спокойно собираем вкусный рацион под ваш график и готовый список покупок на неделю.
+title: Всё здоровое питание в одном приложении — BUFF IT
+description: "Готовые идеи из того, что уже лежит в холодильнике, умный список в магазин и норма белка без весов и запретов."
 route: /nutrition.html
 ogImage: /og/nutrition.jpg
-ogAlt: "Привычная еда без жёстких запретов — BUFF IT"
+ogAlt: "Всё здоровое питание в одном приложении — BUFF IT"
 ---
 
-<LandingPageHero
+<ProgramEditorialHero
   sectionId="nutrition-hero"
   category="Еда без жёстких диет"
-  description="Сначала налаживаем ритм движения, а питание подкручиваем постепенно — из блюд, которые вам действительно нравятся и не отнимают весь вечер у плиты."
-  actionLabel="Войти в «Еду» (BUFF IT ID)"
+  description="Готовые идеи из того, что уже лежит в холодильнике, умный список в магазин и норма белка без весов и запретов."
+  actionLabel="Открыть «Еду»"
   actionHref="https://kitchen.yokhan.xyz/food/"
-  imageSrc="/landing-media/food-desktop.avif"
-  imageAlt="Подбор блюд, расчёт калорийности и список покупок BUFF IT FOOD"
+  secondaryActionLabel="BUFF IT Premium (1 990 ₽/мес)"
+  secondaryActionHref="https://fitness.yokhan.xyz/store?offer=fitness-pass-monthly-rub"
+  imageSrc="/landing-media/food-hero-iphone-cutout-20261203.webp"
+  imageAlt="Главный экран приложения питания BUFF IT на iPhone: вилка из 3 блюд, кнопка Нет сил готовить и план на сегодня"
 >
 
 ```yaml titleLines
-- Вкусная еда на
-- каждый день
+- Всё здоровое питание
+- в одном приложении
 ```
 
-```yaml supportLines
-- Сначала закрепляем привычку двигаться, а потом спокойно меняем рацион без срывов.
-- Привычные продукты, готовый список покупок и никакой готовки в десяти контейнерах.
+```yaml pins
+- value: Не надо считать калории
+  label: Белок и сытость держатся в плане сами
+- value: Легко выбрать продукты
+  label: Список покупок под ваш бюджет и запасы дома
+- value: Вкусные блюда для дома
+  label: Обычная еда и кнопка «Нет сил готовить»
 ```
 
-</LandingPageHero>
+</ProgramEditorialHero>
 
-<LandingCardSection
-  sectionId="nutrition-clarity"
-  eyebrow="Обычные блюда"
-  title="Чтобы тратить чуть больше энергии, чем наедаете — без калькулятора в руке"
-  description="Не нужно жить на гречке или искать редкие ингредиенты: подбираем блюда под ваш вкус и время на готовку."
-  presentation="grid-3"
+<ProgramBenefitsTrack
+  sectionId="nutrition-life"
+  eyebrow="Как это работает в жизни"
+  title="Спокойная еда на каждый день — без срывов на доставку и лишних трат"
+  description="Не трекер калорий и не диета с запретами, а понятная система на каждый вечер и каждый поход в магазин."
+  trackLabel="Как складывается обычная неделя"
 >
 
-```yaml items
-- title: Привычка важнее героизма
-  description: Не сажаем вас на жёсткую диету в первый же день. Если после тренировки нужен капучино — пусть он останется и не сломает систему.
-  variant: benefit
-- title: Понятно без взвешиваний
-  description: Собираем рацион так, чтобы энергия и сытость держались ровно, а калорийность уже была учтена за вас.
-  variant: benefit
-- title: Список покупок на неделю
-  description: Вы видите готовый список в магазин и быстрые замены, когда задерживаетесь на работе или идёте в кафе.
-  variant: benefit
+```yaml benefits
+- number: "01"
+  title: Вечером не нужно гадать, что приготовить
+  description: "Открываете главный экран — там три понятных блюда из продуктов, которые уже дома. Если день выжал все силы, кнопка «Нет сил готовить» оставит быстрые варианты до 10 минут."
+- number: "02"
+  title: В магазине берёте только нужное
+  description: "Умная корзина сама вычитает то, что уже лежит в холодильнике, держит сумму в рамках бюджета и подсказывает тихие замены: больше белка за те же деньги и с привычным вкусом."
+- number: "03"
+  title: Обычная еда без весов и отдельной готовки
+  description: "За минуту отмечаете свайпами, что любите, оставляете любимый кофе или шоколад и при желании подключаете партнёра в общую кухню — порции и покупки пересчитаются сами."
 ```
 
-</LandingCardSection>
+```yaml stages
+- weeks: 1 минута
+  title: Вкусомер
+  summary: Свайпами отмечаете 5 привычных блюд, бюджет и табу
+- weeks: 10 минут
+  title: Умная корзина
+  summary: Готовый чек-лист в магазин за вычетом запасов дома
+- weeks: Каждый день
+  title: Вилка из 3 блюд
+  summary: Выбираете ужин в один клик или жмёте «Нет сил»
+- weeks: Вся неделя
+  title: Буфер дома
+  summary: Подсказывает, что съесть первым, пока продукты свежие
+```
+
+</ProgramBenefitsTrack>
 
 <LandingMediaFeature
-  sectionId="nutrition-flex"
-  eyebrow="Гибкость"
-  title="Ужин в ресторане не ломает неделю"
-  description="Если планы поменялись и вместо домашней готовки вы идёте с друзьями в кафе, достаточно выбрать понятное блюдо по вкусу — завтрашний план спокойно подстроится сам."
+  sectionId="nutrition-smartcart"
+  eyebrow="SmartCart · Умная корзина"
+  title="Список в магазин, который бережёт бюджет и сам добирает белок"
+  description="Сразу видна сумма покупки до кассы и запас по бюджету. В магазине отмечаете купленное прямо в чек-листе и в один клик переносите продукты в запасы кухни — а блок улучшений предлагает спокойные замены вроде греческого йогурта вместо обычного (+14 г белка за ту же цену)."
   align="copy-left"
-  aspect="wide"
-  imageSrc="/landing-media/nutrition-everyday-food-20261018-r2.webp"
-  imageAlt="Обычные блюда, которые легко вписываются в общий план питания"
-  actionLabel="Посмотреть пример на главной"
-  actionHref="/index.html#try"
+  aspect="feature"
+  imageSrc="/landing-media/food-smartcart-iphone-cutout-20261203.webp"
+  mobileImageSrc="/landing-media/food-smartcart-iphone-cutout-20261203.webp"
+  imageAlt="Экран умной корзины SmartCart на iPhone: бюджет, белок на неделю, улучшение продуктов и чек-лист магазина"
+/>
+
+<LandingMediaFeature
+  sectionId="nutrition-kitchen"
+  eyebrow="Живой буфер · Общая кухня"
+  title="Холодильник под присмотром — для одного или на двоих"
+  description="Приложение помнит готовые остатки на утро и сроки годности продуктов, чтобы они не пропадали на задней полке. Живёте вдвоём — приглашаете партнёра в общую кухню с единой корзиной и автоматическим пересчётом порций."
+  align="copy-right"
+  aspect="feature"
+  imageSrc="/landing-media/food-kitchen-iphone-cutout-20261203.webp"
+  mobileImageSrc="/landing-media/food-kitchen-iphone-cutout-20261203.webp"
+  imageAlt="Экран Кухня на iPhone: живой буфер дома, остатки готовой еды и подсказка Съесть первым"
 />
 
 <LandingCta
   sectionId="nutrition-cta"
-  eyebrow="Следующий шаг"
-  title="Свяжем еду с вашими тренировками и графиком"
-  description="Расскажите, что вы любите есть и сколько времени готовы тратить на кухню — подберём решение без диетной тоски."
-  actionLabel="Войти в «Еду» (BUFF IT ID)"
+  eyebrow="Доступ через BUFF IT ID"
+  title="Попробуйте «Еду» в своей обычной неделе"
+  description="Приложение входит в подписку BUFF IT Premium (1 990 ₽/мес) вместе со всеми программами тренировок, Потоком дня и Коннектом."
+  actionLabel="Открыть «Еду»"
   actionHref="https://kitchen.yokhan.xyz/food/"
-  secondaryActionLabel="Обсудить свой рацион"
-  secondaryActionHref="https://t.me/yokhan_yokhan"
+  secondaryActionLabel="BUFF IT Premium (1 990 ₽/мес)"
+  secondaryActionHref="https://fitness.yokhan.xyz/store?offer=fitness-pass-monthly-rub"
 />
 
 <LandingHomeFooter

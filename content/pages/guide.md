@@ -97,11 +97,11 @@ ogAlt: "Как начать тренироваться с нуля или пос
 
 ```yaml items
 - eyebrow: Проба
-  title: Открыть тренировку
-  description: Познакомьтесь с форматом короткого занятия в приложении.
+  title: BUFF IT ID и сервисы
+  description: Познакомьтесь с единым входом, тренировками и питанием в одном аккаунте.
   variant: route
   actionLabel: Открыть
-  actionHref: /app.html
+  actionHref: /account.html
 - eyebrow: Подбор
   title: Сравнить варианты старта
   description: Выберите пробную тренировку, готовую программу или разговор о занятиях с тренером.
@@ -149,7 +149,7 @@ ogAlt: "Как начать тренироваться с нуля или пос
   description="Откройте маршрут входа в фитнес или подберите программу в BUFF IT APP."
   actionLabel="Открыть полный гайд"
   actionHref="/guide/"
-  secondaryActionLabel="Забрать гайд в боте"
+  secondaryActionLabel="Подобрать маршрут"
   secondaryActionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 

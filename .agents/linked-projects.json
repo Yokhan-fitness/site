@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "links": [
+    {
+      "name": "buffit-ds",
+      "direction": "upstream",
+      "repo": "../design-system",
+      "watch": [
+        "public/",
+        "assets/",
+        "images/",
+        "src/"
+      ],
+      "note": "Check BuffIt design-system & brand image parity."
+    }
+  ]
+}

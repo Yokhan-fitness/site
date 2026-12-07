@@ -17,7 +17,7 @@ content:
         src: /landing-media/health-energy-wide-20261020.webp
         alt: Мужчина и женщина с гантелями, гирями и длинными силовыми петлями
         supportLines:
-          - Комфортные пошаговые тренировки
+          - "Комфортные пошаговые тренировки "
           - без перегруза и еда под ваш вкус.
       - id: home-hero-work-and-interests
         label: Офис и киберспорт
@@ -349,8 +349,8 @@ content:
         featured: false
       - id: format-self-guided
         badge: В своём темпе
-        title: Программы и питание в BUFF IT APP
-        subtitle: Последовательные циклы тренировок, привычное меню и общий список продуктов на неделю.
+        title: BUFF IT Premium — программы и питание
+        subtitle: Последовательные циклы тренировок, привычное меню и общий список продуктов на неделю. 7 дней пробно.
         priceLabel: 1 990 ₽/мес · 7 дней пробно
         bullets:
           - Маршруты тренировок под зал, дом и улицу по шагам
@@ -361,7 +361,7 @@ content:
           alt: Мужчина самостоятельно занимается с гирей, сверяясь с экраном телефона
           width: 1536
           height: 1024
-        actionLabel: Оформить Fitness Pass
+        actionLabel: Оформить BUFF IT Premium
         actionRef: appTrial
         featured: false
       - id: format-coaching

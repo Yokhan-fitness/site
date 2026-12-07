@@ -45,11 +45,11 @@ ogAlt: "Сервисы BUFF IT — приложение, еда, видеозв�
   actionLabel: Открыть 10-минутное демо
   actionHref: https://fitness.yokhan.xyz/train/guest
 - eyebrow: Питание
-  title: BUFF IT FOOD
-  description: Обычные блюда под ваши вкусы и время на готовку плюс готовый список продуктов на неделю.
+  title: Еда · BUFF IT FOOD
+  description: Обычные блюда из того, что есть дома, умная корзина и норма белка на неделю.
   variant: route
-  actionLabel: Подробнее о еде
-  actionHref: /nutrition.html
+  actionLabel: Открыть «Еду»
+  actionHref: https://kitchen.yokhan.xyz/food/
 - eyebrow: Видеоразбор
   title: BUFF IT CONNECT
   description: Онлайн-занятия и разбор техники по видеосвязи в комнате без установки сторонних программ.
@@ -61,7 +61,7 @@ ogAlt: "Сервисы BUFF IT — приложение, еда, видеозв�
   description: "Единый вход для сервисов экосистемы: заходите один раз и спокойно переключаетесь между задачами."
   variant: detail
   actionLabel: Как работает вход
-  actionHref: /app.html
+  actionHref: /account.html
 - eyebrow: База знаний
   title: Гайд и разборы
   description: Короткие практические ответы без медицинского птичьего языка — как втянуться, что делать со спиной и где не перегореть.
@@ -83,7 +83,7 @@ ogAlt: "Сервисы BUFF IT — приложение, еда, видеозв�
   eyebrow="Как это помогает"
   title="Завал на работе не отменяет неделю"
   description="Когда вечер пошёл не по плану, не приходится бросать всё до следующего понедельника."
-  presentation="grid-3"
+  presentation="grid-2"
 >
 
 ```yaml items
@@ -93,8 +93,11 @@ ogAlt: "Сервисы BUFF IT — приложение, еда, видеозв�
 - title: Ужин собирается из того, что уже куплено
   description: В меню всегда есть быстрый вариант на 10 минут — не нужно срываться на случайный фастфуд.
   variant: detail
+- title: В отъезде работает короткий режим
+  description: Переключаетесь на комплекс с резинкой в номере и ставите домашние покупки на паузу до возвращения.
+  variant: detail
 - title: Неделя не рассыпается
-  description: Спокойно переносите тяжёлую тренировку на свободный день и идёте дальше без чувства вины.
+  description: Спокойно переносите тяжёлую тренировку на свободный день или правите план с тренером в CONNECT.
   variant: detail
 ```
 
@@ -111,8 +114,8 @@ ogAlt: "Сервисы BUFF IT — приложение, еда, видеозв�
   imageAlt="Единый план тренировок и питания без разрозненных советов"
   actionLabel="Посмотреть тренировки"
   actionHref="/programs.html"
-  secondaryActionLabel="Об авторе"
-  secondaryActionHref="/about.html"
+  secondaryActionLabel="О сервисе «Еда»"
+  secondaryActionHref="/nutrition.html"
 />
 
 <LandingCta

@@ -87,10 +87,10 @@ ogAlt: "Что учесть перед первой тренировкой — B
   sectionId="safety-cta"
   eyebrow="Безопасность"
   title="Вопросы о самочувствии и допуске"
-  description="Посмотрите подробную страницу о стартах с учётом здоровья или откройте памятку в боте."
+  description="Посмотрите подробную страницу о стартах с учётом здоровья или заполните короткую анкету в приложении."
   actionLabel="Посмотреть условия старта"
   actionHref="/health.html"
-  secondaryActionLabel="Памятка в боте"
+  secondaryActionLabel="Анкета перед стартом"
   secondaryActionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
 />
 

@@ -10,9 +10,9 @@ ogAlt: "Занятия и разговор с тренером — BUFF IT"
 <LandingPageHero
   sectionId="calls-hero"
   category="Разговор с тренером"
-  description="Напишите Игорю о цели, опыте и удобном расписании. Вместе обсудите онлайн-формат и следующий шаг. Для очных занятий в Тюмени действуют отдельные условия."
-  actionLabel="Написать Игорю в Telegram"
-  actionHref="https://t.me/yokhan_yokhan"
+  description="Запишитесь на вводный созвон прямо в браузере: обсудите цель, опыт и удобное расписание. Для очных занятий в Тюмени действуют отдельные условия."
+  actionLabel="Записаться на вводный созвон"
+  actionHref="https://fitness.yokhan.xyz/onboarding/personal-survey"
   imageSrc="/landing-media/calls-desktop.avif"
   imageAlt="Онлайн-консультации и тренировки по видеосвязи BUFF IT CONNECT"
 >
@@ -61,12 +61,12 @@ ogAlt: "Занятия и разговор с тренером — BUFF IT"
 <LandingCta
   sectionId="calls-cta"
   eyebrow="Видеосвязь"
-  title="Сравните форматы ведения или откройте видеокомнату"
-  description="Если время уже согласовано — входите в CONNECT; иначе выберите формат сопровождения."
-  actionLabel="Форматы и цены"
-  actionHref="/coaching.html"
-  secondaryActionLabel="Открыть CONNECT"
-  secondaryActionHref="https://connect.yokhan.xyz/"
+  title="Откройте видеокомнату или напишите напрямую"
+  description="Если время уже согласовано — входите в CONNECT; если удобнее обсудить детали в чате, напишите Игорю в Telegram."
+  actionLabel="Открыть CONNECT"
+  actionHref="https://connect.yokhan.xyz/"
+  secondaryActionLabel="Написать Игорю в Telegram"
+  secondaryActionHref="https://t.me/yokhan_yokhan"
 />
 
 <LandingHomeFooter

@@ -149,7 +149,7 @@ ogAlt: "Сила, фигура и подвижность — программы 
   sectionId="women-cta"
   eyebrow="Следующий шаг"
   title="Подберём маршрут под ваш график"
-  description="Ответьте на короткие вопросы в боте или посмотрите доступные варианты старта."
+  description="Ответьте на короткие вопросы в приложении или посмотрите доступные варианты старта."
   actionLabel="Подобрать маршрут"
   actionHref="https://fitness.yokhan.xyz/auth?mode=login&returnTo=%2Fwelcome%2Fsurvey"
   secondaryActionLabel="С чего начать"
