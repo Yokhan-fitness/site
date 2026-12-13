@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "engineVersion": "1.6.0",
+  "mode": "global-hub",
+  "adapterMode": "delegate",
+  "name": "Yokhan Fitness Site",
+  "stack": "web-static",
+  "sourceDirs": [
+    "js"
+  ],
+  "contractsDir": "contracts",
+  "reviewsDir": "reviews",
+  "validateCommand": "node scripts/check-media-dependencies.mjs",
+  "extraGates": [
+    "no-ui-zoo",
+    "no-orphan-or-unwired-ui"
+  ],
+  "defaultViewport": "desktop"
+}

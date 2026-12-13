@@ -1,0 +1,2333 @@
+{
+  "schemaVersion": 1,
+  "cdsVersion": "1.2.0",
+  "legacyDirs": [
+    "scripts"
+  ],
+  "legacyFiles": {
+    "scripts/build-stockholm-preview.mjs": {
+      "id": "legacy/scripts/build-stockholm-preview.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 190,
+      "logicalStatements": 118,
+      "functionCount": 4,
+      "branchCount": 54,
+      "todoCount": 0,
+      "sha256": "cef488d3c37d28feab34f9779e8eb6adff95c14e5455b12d5a2ed3d3c58a0a3d"
+    },
+    "scripts/build-stockholm-public.mjs": {
+      "id": "legacy/scripts/build-stockholm-public.mjs",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 60,
+      "logicalStatements": 40,
+      "functionCount": 0,
+      "branchCount": 22,
+      "todoCount": 0,
+      "sha256": "8722a6ed843ea75977145f3c63d0aca3b57cf89b7806686b3cdff96135e615eb"
+    },
+    "scripts/capture-home-visual.mjs": {
+      "id": "legacy/scripts/capture-home-visual.mjs",
+      "triageStatus": "unsplit",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 103,
+      "logicalStatements": 51,
+      "functionCount": 2,
+      "branchCount": 8,
+      "todoCount": 0,
+      "sha256": "0fdb05e10440d8220179cc59626e7ceab3f58d86727265fa2a9ac8f21546aa90"
+    },
+    "scripts/check-audience-media.mjs": {
+      "id": "legacy/scripts/check-audience-media.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 113,
+      "logicalStatements": 54,
+      "functionCount": 6,
+      "branchCount": 19,
+      "todoCount": 0,
+      "sha256": "2907015639f3ed7ed6f422af874373b08aa925a6a35054b493c602cc92423971"
+    },
+    "scripts/check-coaching-layout.mjs": {
+      "id": "legacy/scripts/check-coaching-layout.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 197,
+      "logicalStatements": 78,
+      "functionCount": 2,
+      "branchCount": 80,
+      "todoCount": 0,
+      "sha256": "e30bec417ac772556a52db7d908e1742c775724abe47bc76bf99749b4c461b77"
+    },
+    "scripts/check-home-layout.mjs": {
+      "id": "legacy/scripts/check-home-layout.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 196,
+      "logicalStatements": 120,
+      "functionCount": 10,
+      "branchCount": 46,
+      "todoCount": 0,
+      "sha256": "7098af9d0b53ba3396c8db018bb89226835013f13a208890f196f7be2cbd134e"
+    },
+    "scripts/check-landing-component-coverage.mjs": {
+      "id": "legacy/scripts/check-landing-component-coverage.mjs",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 40,
+      "logicalStatements": 24,
+      "functionCount": 1,
+      "branchCount": 10,
+      "todoCount": 0,
+      "sha256": "805aba0dc33f73ac499fedc3076e65bf78c6991a066f95d6479d9b3ed6026a67"
+    },
+    "scripts/check-media-dependencies.mjs": {
+      "id": "legacy/scripts/check-media-dependencies.mjs",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 119,
+      "logicalStatements": 66,
+      "functionCount": 3,
+      "branchCount": 17,
+      "todoCount": 0,
+      "sha256": "ebee68d9c52d39fbee85e4c5bae7de80867a655f72f4062021d86606834256c9"
+    },
+    "scripts/check-media-role-contract.mjs": {
+      "id": "legacy/scripts/check-media-role-contract.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 147,
+      "logicalStatements": 89,
+      "functionCount": 5,
+      "branchCount": 58,
+      "todoCount": 0,
+      "sha256": "57d088592ef289fe21e1628139cbf79094b25f7a6feca13c9ef43952b373490f"
+    },
+    "scripts/check-page-grid.mjs": {
+      "id": "legacy/scripts/check-page-grid.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 103,
+      "logicalStatements": 44,
+      "functionCount": 6,
+      "branchCount": 33,
+      "todoCount": 0,
+      "sha256": "a7f498bde5f4884e54d454d15825d7177735124715a8ed2c4360ee3dd214a244"
+    },
+    "scripts/check-public-buffit.py": {
+      "id": "legacy/scripts/check-public-buffit.py",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 419,
+      "logicalStatements": 164,
+      "functionCount": 0,
+      "branchCount": 3,
+      "todoCount": 0,
+      "sha256": "5509868d7c178287913275c8058ddebc043f7bf4a177d26ba19ba6b41039493b"
+    },
+    "scripts/check-public-seo.py": {
+      "id": "legacy/scripts/check-public-seo.py",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 229,
+      "logicalStatements": 143,
+      "functionCount": 9,
+      "branchCount": 22,
+      "todoCount": 0,
+      "sha256": "901550727a8b6607450a6609b8a428b0c3eb9dfc4b96b81317c13ed18d1f710b"
+    },
+    "scripts/check-transfer-allowlist.js": {
+      "id": "legacy/scripts/check-transfer-allowlist.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 98,
+      "logicalStatements": 69,
+      "functionCount": 4,
+      "branchCount": 44,
+      "todoCount": 0,
+      "sha256": "8949e1f8abe23fa6ef8624516220691dafd34db79925894b4f13437a790d7332"
+    },
+    "scripts/code-intelligence-tools.js": {
+      "id": "legacy/scripts/code-intelligence-tools.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 422,
+      "logicalStatements": 311,
+      "functionCount": 27,
+      "branchCount": 184,
+      "todoCount": 0,
+      "sha256": "fc13b3615dabefb63d6439a424842ca80c9e8e75bc851e2dbb0463537fae58f7"
+    },
+    "scripts/codex-agent-policy.js": {
+      "id": "legacy/scripts/codex-agent-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 662,
+      "logicalStatements": 31,
+      "functionCount": 8,
+      "branchCount": 30,
+      "todoCount": 0,
+      "sha256": "9f2a1c8ee919837e6a626c20d47f5165fc25e636ac53c73d627940e085596ba0"
+    },
+    "scripts/codex-delegation-report.js": {
+      "id": "legacy/scripts/codex-delegation-report.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 249,
+      "logicalStatements": 220,
+      "functionCount": 3,
+      "branchCount": 166,
+      "todoCount": 0,
+      "sha256": "d2586f64657d22d4d73219e96e596be261a155cdf19a4d67e8588cef6e2d4687"
+    },
+    "scripts/codex-hooks.js": {
+      "id": "legacy/scripts/codex-hooks.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 537,
+      "logicalStatements": 381,
+      "functionCount": 19,
+      "branchCount": 265,
+      "todoCount": 0,
+      "sha256": "65652c558fcf000545e2d0cfd636f9ddf434af207316ceb0c181ab96f1e75ca5"
+    },
+    "scripts/codex-route-config.js": {
+      "id": "legacy/scripts/codex-route-config.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 312,
+      "logicalStatements": 16,
+      "functionCount": 0,
+      "branchCount": 5,
+      "todoCount": 0,
+      "sha256": "96ef532f729a7c02a54349a2a0698a997fccbd4f3aa13031600de382ef575149"
+    },
+    "scripts/codex-route-task.js": {
+      "id": "legacy/scripts/codex-route-task.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 478,
+      "logicalStatements": 282,
+      "functionCount": 21,
+      "branchCount": 193,
+      "todoCount": 0,
+      "sha256": "c40afce825e6d1c5015d0228d06a624215335af623aa4e6ad6fdd0cd5282bafe"
+    },
+    "scripts/codex-routing-cases-a.js": {
+      "id": "legacy/scripts/codex-routing-cases-a.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 346,
+      "logicalStatements": 42,
+      "functionCount": 1,
+      "branchCount": 0,
+      "todoCount": 0,
+      "sha256": "21fd631b893a5dec550f6f29fe9058a62b60e59c1944762fac36120498c2ee94"
+    },
+    "scripts/codex-routing-cases-b.js": {
+      "id": "legacy/scripts/codex-routing-cases-b.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 430,
+      "logicalStatements": 54,
+      "functionCount": 1,
+      "branchCount": 2,
+      "todoCount": 0,
+      "sha256": "a7453034beb891d818eff3837694889371e7538391a3bdf7a878d19cade99b9a"
+    },
+    "scripts/codex-turn.js": {
+      "id": "legacy/scripts/codex-turn.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 73,
+      "logicalStatements": 51,
+      "functionCount": 1,
+      "branchCount": 43,
+      "todoCount": 0,
+      "sha256": "756fce35139f5680a1e2a9d23ea8dfe3fd06b0e1cb47347aebebda4d9edf7178"
+    },
+    "scripts/configure-codex-mcp.js": {
+      "id": "legacy/scripts/configure-codex-mcp.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 156,
+      "logicalStatements": 110,
+      "functionCount": 11,
+      "branchCount": 48,
+      "todoCount": 0,
+      "sha256": "57fe231b8ed0c332a7283e7ce488fc723c7666b93c609931808bd8fb385e1493"
+    },
+    "scripts/landing-home-candidate.mjs": {
+      "id": "legacy/scripts/landing-home-candidate.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 494,
+      "logicalStatements": 329,
+      "functionCount": 13,
+      "branchCount": 158,
+      "todoCount": 0,
+      "sha256": "51bb782ddfbbb16b2890435fa78c8239daf3c7a5fc8864fbf7b9db85dc37bd21"
+    },
+    "scripts/lesson-index.js": {
+      "id": "legacy/scripts/lesson-index.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 319,
+      "logicalStatements": 226,
+      "functionCount": 17,
+      "branchCount": 136,
+      "todoCount": 0,
+      "sha256": "fc2292d879c2621f99e60e1b423fe6ea6240f24b0e3d4a3adba1d2d48d0fb6ac"
+    },
+    "scripts/lib/change-strategy-policy.js": {
+      "id": "legacy/scripts/lib/change-strategy-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 363,
+      "logicalStatements": 231,
+      "functionCount": 23,
+      "branchCount": 134,
+      "todoCount": 0,
+      "sha256": "1c9285c997a3592de52bdc56c327c7b884f3ce7b25278344e0afc4a41fc2e1c6"
+    },
+    "scripts/lib/code-intelligence-policy.js": {
+      "id": "legacy/scripts/lib/code-intelligence-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 230,
+      "logicalStatements": 111,
+      "functionCount": 14,
+      "branchCount": 76,
+      "todoCount": 0,
+      "sha256": "62165fa6874ba4c5df3ae104fa1785ec393c069a123d8dffa61cb402986e52e2"
+    },
+    "scripts/lib/codex-discovery-reroute.js": {
+      "id": "legacy/scripts/lib/codex-discovery-reroute.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 100,
+      "logicalStatements": 63,
+      "functionCount": 3,
+      "branchCount": 28,
+      "todoCount": 0,
+      "sha256": "96ba78d98d576ab2dd355a9f1dceb9e14daf7ff117fa276d4e2e6d6f2281e89d"
+    },
+    "scripts/lib/codex-request-context.js": {
+      "id": "legacy/scripts/lib/codex-request-context.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 98,
+      "logicalStatements": 71,
+      "functionCount": 6,
+      "branchCount": 44,
+      "todoCount": 0,
+      "sha256": "c14dfaa20047e4cc507471065d7e653e1e104b709d30ebd736f307ea53eaf393"
+    },
+    "scripts/lib/codex-request-recovery.js": {
+      "id": "legacy/scripts/lib/codex-request-recovery.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 320,
+      "logicalStatements": 244,
+      "functionCount": 12,
+      "branchCount": 140,
+      "todoCount": 0,
+      "sha256": "2d9fd9f9bcd338a285f20d58a428465e211c0846145eb963e11ea72db71e4d30"
+    },
+    "scripts/lib/codex-route-cli.js": {
+      "id": "legacy/scripts/lib/codex-route-cli.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 63,
+      "logicalStatements": 44,
+      "functionCount": 5,
+      "branchCount": 15,
+      "todoCount": 0,
+      "sha256": "1ee0686d14da310166b9176039d6c2d14655ad7b9fee47dcaa9e5be2b07b24cd"
+    },
+    "scripts/lib/codex-route-intents.js": {
+      "id": "legacy/scripts/lib/codex-route-intents.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 202,
+      "logicalStatements": 83,
+      "functionCount": 5,
+      "branchCount": 29,
+      "todoCount": 0,
+      "sha256": "88c734cd2f8a6f87ad86b4374708fa9982287f7be9578e3f7933fa9139500acf"
+    },
+    "scripts/lib/codex-route-summary.js": {
+      "id": "legacy/scripts/lib/codex-route-summary.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 53,
+      "logicalStatements": 9,
+      "functionCount": 2,
+      "branchCount": 32,
+      "todoCount": 0,
+      "sha256": "215787c1a4234211414b48e98d241ad402dcf38baa44a697ed7421ae4f69ea98"
+    },
+    "scripts/lib/codex-runtime.js": {
+      "id": "legacy/scripts/lib/codex-runtime.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 61,
+      "logicalStatements": 40,
+      "functionCount": 2,
+      "branchCount": 9,
+      "todoCount": 0,
+      "sha256": "567658567e176f3796e7c2945c7e650b7e8be18769977f2219188ef45f509dcc"
+    },
+    "scripts/lib/codex-turn-policy.js": {
+      "id": "legacy/scripts/lib/codex-turn-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 462,
+      "logicalStatements": 381,
+      "functionCount": 31,
+      "branchCount": 222,
+      "todoCount": 0,
+      "sha256": "d7b7b224dd3b18400b8e07a499995b1e1a74ca1dd1374f1c13baabd4b89e7880"
+    },
+    "scripts/lib/external-worker-policy.js": {
+      "id": "legacy/scripts/lib/external-worker-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 52,
+      "logicalStatements": 35,
+      "functionCount": 2,
+      "branchCount": 44,
+      "todoCount": 0,
+      "sha256": "471f6171675635be94cb5f31e989d01124aedc0d7f583f4cd7b9cd917af5f827"
+    },
+    "scripts/lib/managed-cache.js": {
+      "id": "legacy/scripts/lib/managed-cache.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 857,
+      "logicalStatements": 789,
+      "functionCount": 59,
+      "branchCount": 426,
+      "todoCount": 0,
+      "sha256": "4af608be95774c3411e5cb8dca99bdd70e1dde8432cecdf3ae5a1bd6fe6315d9"
+    },
+    "scripts/lib/managed-observation-worker.js": {
+      "id": "legacy/scripts/lib/managed-observation-worker.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 397,
+      "logicalStatements": 326,
+      "functionCount": 9,
+      "branchCount": 215,
+      "todoCount": 0,
+      "sha256": "35de23879347fea03ed2793960eae81b1c83ca11ccff116f17767a96ff49e399"
+    },
+    "scripts/lib/managed-process.js": {
+      "id": "legacy/scripts/lib/managed-process.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 379,
+      "logicalStatements": 307,
+      "functionCount": 19,
+      "branchCount": 196,
+      "todoCount": 0,
+      "sha256": "3413dfeb1f66a3f6b4b6b8081fbdd9274b6263e0f1dfd84332046c4e309a6672"
+    },
+    "scripts/lib/managed-run-ownership.js": {
+      "id": "legacy/scripts/lib/managed-run-ownership.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 93,
+      "logicalStatements": 61,
+      "functionCount": 9,
+      "branchCount": 73,
+      "todoCount": 0,
+      "sha256": "edb093cf6c0307e98b6ea37eba0f63d554217ef1cfef39695fd50a9c7ac83548"
+    },
+    "scripts/lib/managed-run-profiles.js": {
+      "id": "legacy/scripts/lib/managed-run-profiles.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 99,
+      "logicalStatements": 71,
+      "functionCount": 3,
+      "branchCount": 53,
+      "todoCount": 0,
+      "sha256": "1fbfab93f5651a3f00f5d6866437048bf761e379a843dac05659029783a9a9a4"
+    },
+    "scripts/lib/managed-run-report.js": {
+      "id": "legacy/scripts/lib/managed-run-report.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 99,
+      "logicalStatements": 86,
+      "functionCount": 7,
+      "branchCount": 38,
+      "todoCount": 0,
+      "sha256": "0632d7001535e3e24db2dec75d6bf130d33482385e5ed6b2af39643fe83c1ffb"
+    },
+    "scripts/lib/managed-temp.js": {
+      "id": "legacy/scripts/lib/managed-temp.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 1112,
+      "logicalStatements": 938,
+      "functionCount": 43,
+      "branchCount": 609,
+      "todoCount": 0,
+      "sha256": "d150648f35f1c333347b690ac7b65131fcdf07e1bfd194f4b90ea5354b10ca1f"
+    },
+    "scripts/lib/outcome-acceptance.js": {
+      "id": "legacy/scripts/lib/outcome-acceptance.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 233,
+      "logicalStatements": 190,
+      "functionCount": 13,
+      "branchCount": 114,
+      "todoCount": 0,
+      "sha256": "dca178da2c80f0c64213eb90221bb7458cc291ce6c883c9ddc17ee138ec1d5af"
+    },
+    "scripts/lib/progressive-plan.js": {
+      "id": "legacy/scripts/lib/progressive-plan.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 106,
+      "logicalStatements": 63,
+      "functionCount": 9,
+      "branchCount": 30,
+      "todoCount": 0,
+      "sha256": "e468ece7a56fd9bd8cd49fdca97fa3b6edc9422451c9f339d096ebcb0ef2bb86"
+    },
+    "scripts/lib/safe-config-write.js": {
+      "id": "legacy/scripts/lib/safe-config-write.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 96,
+      "logicalStatements": 71,
+      "functionCount": 6,
+      "branchCount": 38,
+      "todoCount": 0,
+      "sha256": "affef0f39b8dd4f76fa0740a8b385e5b9d12308d66f151a3b58f4ed60062a93b"
+    },
+    "scripts/lib/setup-manifest.js": {
+      "id": "legacy/scripts/lib/setup-manifest.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 104,
+      "logicalStatements": 78,
+      "functionCount": 3,
+      "branchCount": 28,
+      "todoCount": 0,
+      "sha256": "7c271bc0d787f3bd86f3a163377163541f26880df8e32c5dfa06bc789be80150"
+    },
+    "scripts/lib/skill-links.js": {
+      "id": "legacy/scripts/lib/skill-links.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 147,
+      "logicalStatements": 37,
+      "functionCount": 5,
+      "branchCount": 23,
+      "todoCount": 0,
+      "sha256": "8e2ca9e6722a999eeae3bd047fe7cf5d9bf459951faa9cb20148b5b8f073cfb3"
+    },
+    "scripts/lib/storage-operation-hooks.js": {
+      "id": "legacy/scripts/lib/storage-operation-hooks.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 112,
+      "logicalStatements": 29,
+      "functionCount": 5,
+      "branchCount": 35,
+      "todoCount": 0,
+      "sha256": "ed17f9eb234738a6ad8352e095c806d635442c6d04087754035b173a881f4ce5"
+    },
+    "scripts/lib/storage-operation-registry.js": {
+      "id": "legacy/scripts/lib/storage-operation-registry.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 572,
+      "logicalStatements": 452,
+      "functionCount": 39,
+      "branchCount": 261,
+      "todoCount": 0,
+      "sha256": "8b4258f7e25c639d6bdd43f9bbf19aa1191d1a57f0e14ba8a58f8ff9a4571f39"
+    },
+    "scripts/lib/storage-volume-registry.js": {
+      "id": "legacy/scripts/lib/storage-volume-registry.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 398,
+      "logicalStatements": 328,
+      "functionCount": 27,
+      "branchCount": 136,
+      "todoCount": 0,
+      "sha256": "516590c1220e581f9c0da607c3bfa4c77c33357ab2ea4e4ec486793aab32d41f"
+    },
+    "scripts/lib/subagent-trace.js": {
+      "id": "legacy/scripts/lib/subagent-trace.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 646,
+      "logicalStatements": 459,
+      "functionCount": 40,
+      "branchCount": 347,
+      "todoCount": 0,
+      "sha256": "f7b7cd327dfb3a8bc09cd61b1ce53f8bc0fb91895421f89bf5cbee0969f32c45"
+    },
+    "scripts/lib/sync-manifest-reconcile.js": {
+      "id": "legacy/scripts/lib/sync-manifest-reconcile.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 214,
+      "logicalStatements": 144,
+      "functionCount": 9,
+      "branchCount": 78,
+      "todoCount": 0,
+      "sha256": "1a55a51ac454df1d0554a2e20986cd7b016fd4c0cf46d118832a98bee691faac"
+    },
+    "scripts/lib/sync-safe-copy.js": {
+      "id": "legacy/scripts/lib/sync-safe-copy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 131,
+      "logicalStatements": 94,
+      "functionCount": 10,
+      "branchCount": 47,
+      "todoCount": 0,
+      "sha256": "d4b89c516187f9215aefa9791b5bf14c7c6b81460ea00217f073eb68dcd68a2c"
+    },
+    "scripts/lib/sync-template-apply.js": {
+      "id": "legacy/scripts/lib/sync-template-apply.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 118,
+      "logicalStatements": 91,
+      "functionCount": 5,
+      "branchCount": 40,
+      "todoCount": 0,
+      "sha256": "17ae59233e02fa113bd3d68cedd8dad2e2151187f100dc35b361ee143b843624"
+    },
+    "scripts/lib/sync-template-core.js": {
+      "id": "legacy/scripts/lib/sync-template-core.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 245,
+      "logicalStatements": 187,
+      "functionCount": 16,
+      "branchCount": 106,
+      "todoCount": 0,
+      "sha256": "44ae20d7d1e8a5b4113981eea2553f752bf2af0afa244be351da986c7bdb9386"
+    },
+    "scripts/lib/task-wave-handoff.js": {
+      "id": "legacy/scripts/lib/task-wave-handoff.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 615,
+      "logicalStatements": 448,
+      "functionCount": 22,
+      "branchCount": 337,
+      "todoCount": 0,
+      "sha256": "fc1c72726b350e7604976f3cc64da78fd8d17160d5d5b8ba6b18faf4b39051dc"
+    },
+    "scripts/lib/template-payload-policy.js": {
+      "id": "legacy/scripts/lib/template-payload-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 60,
+      "logicalStatements": 28,
+      "functionCount": 4,
+      "branchCount": 42,
+      "todoCount": 0,
+      "sha256": "c3ff82097c9d33598af800b4310efbd9acd69815695ba6403d22a88a2ea90ca5"
+    },
+    "scripts/lib/writing-editorial-review.js": {
+      "id": "legacy/scripts/lib/writing-editorial-review.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 332,
+      "logicalStatements": 255,
+      "functionCount": 13,
+      "branchCount": 174,
+      "todoCount": 0,
+      "sha256": "3a9b95e367df56308188483c86cc17f821ae4d9d49353ada86178a0f7ba651df"
+    },
+    "scripts/lib/writing-external-tool-policy.js": {
+      "id": "legacy/scripts/lib/writing-external-tool-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 86,
+      "logicalStatements": 57,
+      "functionCount": 7,
+      "branchCount": 36,
+      "todoCount": 0,
+      "sha256": "c059b15894c986892fe7d355fd6c301fc23ab113bff63b1689298a15de892d31"
+    },
+    "scripts/lib/writing-intent.js": {
+      "id": "legacy/scripts/lib/writing-intent.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 193,
+      "logicalStatements": 38,
+      "functionCount": 10,
+      "branchCount": 69,
+      "todoCount": 0,
+      "sha256": "cce55778588792a4a7be7970790dd70d22b93c56dce3ba50510fe53281a9ac5b"
+    },
+    "scripts/lib/writing-library-index.js": {
+      "id": "legacy/scripts/lib/writing-library-index.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 292,
+      "logicalStatements": 222,
+      "functionCount": 5,
+      "branchCount": 52,
+      "todoCount": 0,
+      "sha256": "0a3dbcbf45c9fa13f523cc14b8e09a21998447a004e9b3b6963f7562990f6ab5"
+    },
+    "scripts/lib/writing-library-policy.js": {
+      "id": "legacy/scripts/lib/writing-library-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 37,
+      "logicalStatements": 27,
+      "functionCount": 1,
+      "branchCount": 25,
+      "todoCount": 0,
+      "sha256": "2bb1c5ed9fffa82d835e174e505a8a5a0d9b20c8dc067bbce5536086b785481d"
+    },
+    "scripts/lib/writing-library-provision.js": {
+      "id": "legacy/scripts/lib/writing-library-provision.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 298,
+      "logicalStatements": 217,
+      "functionCount": 17,
+      "branchCount": 136,
+      "todoCount": 0,
+      "sha256": "bcb31b830b1fc2e3e148ab3a329f2e721af991cd3253dc5af7197b6a3dfb5238"
+    },
+    "scripts/lib/writing-library-retrieve.js": {
+      "id": "legacy/scripts/lib/writing-library-retrieve.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 285,
+      "logicalStatements": 225,
+      "functionCount": 8,
+      "branchCount": 218,
+      "todoCount": 0,
+      "sha256": "a95034f8d06c912dd8bddb278c526ce122b30e75376507e48b6f0e0c84666aab"
+    },
+    "scripts/lib/writing-library-store.js": {
+      "id": "legacy/scripts/lib/writing-library-store.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 144,
+      "logicalStatements": 106,
+      "functionCount": 8,
+      "branchCount": 67,
+      "todoCount": 0,
+      "sha256": "911f10034d1acc4a0b4ddb5f1db4e53fccf150a4ad4a9a055bb3ed3e9c593569"
+    },
+    "scripts/lib/writing-path-policy.js": {
+      "id": "legacy/scripts/lib/writing-path-policy.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 26,
+      "logicalStatements": 18,
+      "functionCount": 1,
+      "branchCount": 9,
+      "todoCount": 0,
+      "sha256": "2befb435517eb1cdc8dfc37f56fb84eb01044ad4a657b43bb48e02a0fa8d597d"
+    },
+    "scripts/lib/writing-reading-plan.js": {
+      "id": "legacy/scripts/lib/writing-reading-plan.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 150,
+      "logicalStatements": 119,
+      "functionCount": 5,
+      "branchCount": 88,
+      "todoCount": 0,
+      "sha256": "14b73d142763962c65f84f91b4d6d54b446d3b59942687654679f4323d33fed9"
+    },
+    "scripts/lib/writing-reference-policy.js": {
+      "id": "legacy/scripts/lib/writing-reference-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 353,
+      "logicalStatements": 245,
+      "functionCount": 24,
+      "branchCount": 178,
+      "todoCount": 0,
+      "sha256": "07ad423b55fb25b414989d232c4d81bb93cf2503f42443ca1767e411c12bd5c5"
+    },
+    "scripts/lib/writing-route-policy.js": {
+      "id": "legacy/scripts/lib/writing-route-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 262,
+      "logicalStatements": 185,
+      "functionCount": 18,
+      "branchCount": 108,
+      "todoCount": 0,
+      "sha256": "1713ca9050bf68942657f4392abf41c25264c5ff5446a5ceb2d7d401f375c202"
+    },
+    "scripts/managed-temp.js": {
+      "id": "legacy/scripts/managed-temp.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 650,
+      "logicalStatements": 541,
+      "functionCount": 44,
+      "branchCount": 498,
+      "todoCount": 0,
+      "sha256": "312b0a084fcd7d1b45e3988b754c5b2c1f9fbde5b89e5cba2a8d02585430d149"
+    },
+    "scripts/orca-setup.js": {
+      "id": "legacy/scripts/orca-setup.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 337,
+      "logicalStatements": 259,
+      "functionCount": 14,
+      "branchCount": 199,
+      "todoCount": 0,
+      "sha256": "73e13f7487343673a9f20c8034d67df3ff4b98859f0396f9048e4924fd19520e"
+    },
+    "scripts/progressive-status.js": {
+      "id": "legacy/scripts/progressive-status.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 319,
+      "logicalStatements": 189,
+      "functionCount": 21,
+      "branchCount": 77,
+      "todoCount": 0,
+      "sha256": "b411ceefa167a1c7ea8a13003884382dde3b7ce157fbe72686a1f97dc64f231e"
+    },
+    "scripts/public-presentation.mjs": {
+      "id": "legacy/scripts/public-presentation.mjs",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 72,
+      "logicalStatements": 28,
+      "functionCount": 2,
+      "branchCount": 12,
+      "todoCount": 0,
+      "sha256": "5ab3c94817dde474afb1a0e99ae0acf6da99b5e0b332e81fa5fbf8f76575864e"
+    },
+    "scripts/site-header-contract.mjs": {
+      "id": "legacy/scripts/site-header-contract.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 149,
+      "logicalStatements": 98,
+      "functionCount": 4,
+      "branchCount": 58,
+      "todoCount": 0,
+      "sha256": "76af02d8e21650ad100b3654acd549b965330dc11498a780ea5aa904093846ce"
+    },
+    "scripts/stockholm-public-core.mjs": {
+      "id": "legacy/scripts/stockholm-public-core.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 754,
+      "logicalStatements": 476,
+      "functionCount": 10,
+      "branchCount": 114,
+      "todoCount": 0,
+      "sha256": "3c56dc64457d5a817e0acdf1367e139a6ab2b409705debd6431becca08c912f9"
+    },
+    "scripts/storage-operation.js": {
+      "id": "legacy/scripts/storage-operation.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 51,
+      "logicalStatements": 51,
+      "functionCount": 3,
+      "branchCount": 20,
+      "todoCount": 0,
+      "sha256": "be54a5e2e768401e8f5417072b060fb0916e1f23a2578e40f1593dc6ae8664e8"
+    },
+    "scripts/submit-indexnow.py": {
+      "id": "legacy/scripts/submit-indexnow.py",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 63,
+      "logicalStatements": 28,
+      "functionCount": 3,
+      "branchCount": 5,
+      "todoCount": 0,
+      "sha256": "44f8293fcb68d1024b46e8bc90d852f522a38b49cb5eb47bdb693a3498af99a3"
+    },
+    "scripts/sync-all.js": {
+      "id": "legacy/scripts/sync-all.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 71,
+      "logicalStatements": 59,
+      "functionCount": 4,
+      "branchCount": 29,
+      "todoCount": 0,
+      "sha256": "439e537c88b660e6cb221bff9dab94055a02031327f8126912ce1eeef97a6aa9"
+    },
+    "scripts/sync-template.js": {
+      "id": "legacy/scripts/sync-template.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 188,
+      "logicalStatements": 145,
+      "functionCount": 12,
+      "branchCount": 82,
+      "todoCount": 0,
+      "sha256": "58d835d23edae8eddc381aa04032270101a82f02d56de1f3733a0918c8f60642"
+    },
+    "scripts/test-change-strategy.js": {
+      "id": "legacy/scripts/test-change-strategy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 336,
+      "logicalStatements": 208,
+      "functionCount": 17,
+      "branchCount": 12,
+      "todoCount": 0,
+      "sha256": "98ab96df58072075a8affe6f7bfca91d4b71073ece8d2f3ea76909fc35d27e3f"
+    },
+    "scripts/test-ci-native-exit.js": {
+      "id": "legacy/scripts/test-ci-native-exit.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 138,
+      "logicalStatements": 87,
+      "functionCount": 0,
+      "branchCount": 9,
+      "todoCount": 0,
+      "sha256": "d72ed4390299ef92d5005dea7120bd91f082b1cb96d2aa255609c199f7407bfa"
+    },
+    "scripts/test-coaching-source.js": {
+      "id": "legacy/scripts/test-coaching-source.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 41,
+      "logicalStatements": 25,
+      "functionCount": 1,
+      "branchCount": 2,
+      "todoCount": 0,
+      "sha256": "22be0b06799a060958a562545a0b6c5ebc16c0751ca72d3733313b3892faebf7"
+    },
+    "scripts/test-code-intelligence-tools.js": {
+      "id": "legacy/scripts/test-code-intelligence-tools.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 97,
+      "logicalStatements": 56,
+      "functionCount": 1,
+      "branchCount": 13,
+      "todoCount": 0,
+      "sha256": "cf9f3a3658fc1a80882c23288b694cd810db572397690d452e5bb2e36ebfaeb2"
+    },
+    "scripts/test-codex-agent-policy.js": {
+      "id": "legacy/scripts/test-codex-agent-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 509,
+      "logicalStatements": 243,
+      "functionCount": 19,
+      "branchCount": 22,
+      "todoCount": 0,
+      "sha256": "de7a3674761f3521e1742733bd73325be53e20b57e9437ddfa751f27ebb23781"
+    },
+    "scripts/test-codex-delegation-report.js": {
+      "id": "legacy/scripts/test-codex-delegation-report.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 260,
+      "logicalStatements": 198,
+      "functionCount": 1,
+      "branchCount": 55,
+      "todoCount": 0,
+      "sha256": "865bfd4b4f9e78e7250680990ed24a7588884339389dffb9ccf3b4044c9854c0"
+    },
+    "scripts/test-codex-final-carrier.js": {
+      "id": "legacy/scripts/test-codex-final-carrier.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 150,
+      "logicalStatements": 87,
+      "functionCount": 8,
+      "branchCount": 11,
+      "todoCount": 0,
+      "sha256": "fd19569368bf723f8817532f934b9c89a6e1911d627ed0b6bc5e4a0092c35c7b"
+    },
+    "scripts/test-codex-hooks.js": {
+      "id": "legacy/scripts/test-codex-hooks.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 1099,
+      "logicalStatements": 837,
+      "functionCount": 9,
+      "branchCount": 142,
+      "todoCount": 0,
+      "sha256": "e808776d2a073db3a81e409ed4f62501a3f4b36deda600ac02620d6e1bf6ce4c"
+    },
+    "scripts/test-codex-mcp-config.js": {
+      "id": "legacy/scripts/test-codex-mcp-config.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 70,
+      "logicalStatements": 53,
+      "functionCount": 1,
+      "branchCount": 8,
+      "todoCount": 0,
+      "sha256": "438c45e24e32e00dc7040e84e76aeceb85135652298a4adfe9ddc7b643c108ae"
+    },
+    "scripts/test-codex-request-recovery.js": {
+      "id": "legacy/scripts/test-codex-request-recovery.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 358,
+      "logicalStatements": 265,
+      "functionCount": 11,
+      "branchCount": 26,
+      "todoCount": 0,
+      "sha256": "b4e75bbb69fb0e57b4e3b9426383371d9a1adecdb892093ef6e596d5c2ea9b81"
+    },
+    "scripts/test-codex-routing.js": {
+      "id": "legacy/scripts/test-codex-routing.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 766,
+      "logicalStatements": 392,
+      "functionCount": 8,
+      "branchCount": 71,
+      "todoCount": 0,
+      "sha256": "171a8399a07ac00393f4367876d004667c6e525f2f016173c8f9eadf59c96293"
+    },
+    "scripts/test-codex-runtime.js": {
+      "id": "legacy/scripts/test-codex-runtime.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 69,
+      "logicalStatements": 34,
+      "functionCount": 1,
+      "branchCount": 5,
+      "todoCount": 0,
+      "sha256": "cdd9430f5fb027bd88cd7f702311e0ba672baee0a10600d2a9a3816747152aa3"
+    },
+    "scripts/test-codex-workflows-live.js": {
+      "id": "legacy/scripts/test-codex-workflows-live.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 129,
+      "logicalStatements": 107,
+      "functionCount": 3,
+      "branchCount": 66,
+      "todoCount": 0,
+      "sha256": "9a4e24e666b132129b587f239822ab46a92ef74509a5d6671b4aa0eb591d4cca"
+    },
+    "scripts/test-design-policy.js": {
+      "id": "legacy/scripts/test-design-policy.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 60,
+      "logicalStatements": 32,
+      "functionCount": 2,
+      "branchCount": 5,
+      "todoCount": 0,
+      "sha256": "2866a99139ef9da46cca111936b7333c1935f29f075ceb827ddbf81e3025b66e"
+    },
+    "scripts/test-landing-home-candidate.mjs": {
+      "id": "legacy/scripts/test-landing-home-candidate.mjs",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 328,
+      "logicalStatements": 244,
+      "functionCount": 3,
+      "branchCount": 6,
+      "todoCount": 0,
+      "sha256": "ea3a60012ec36386816eaafcd3f622b658aa0906b30987e1cda228ae4f45d16d"
+    },
+    "scripts/test-lesson-index.js": {
+      "id": "legacy/scripts/test-lesson-index.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 131,
+      "logicalStatements": 75,
+      "functionCount": 4,
+      "branchCount": 25,
+      "todoCount": 0,
+      "sha256": "f7a2d71397d8b88b45196a3bae21fbb76a7750e01996b8504df669a5dded9451"
+    },
+    "scripts/test-lessons.js": {
+      "id": "legacy/scripts/test-lessons.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 37,
+      "logicalStatements": 15,
+      "functionCount": 0,
+      "branchCount": 2,
+      "todoCount": 0,
+      "sha256": "c9a36e9f6c07671a805feda944a154dc22da42bde4da756dfb4ad5cda4914435"
+    },
+    "scripts/test-managed-cache.js": {
+      "id": "legacy/scripts/test-managed-cache.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 597,
+      "logicalStatements": 534,
+      "functionCount": 15,
+      "branchCount": 150,
+      "todoCount": 0,
+      "sha256": "6370371327202cef72e7cffb9f9910b11ee547c1ec5ede1341c8fe49a3003ac7"
+    },
+    "scripts/test-managed-process.js": {
+      "id": "legacy/scripts/test-managed-process.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 204,
+      "logicalStatements": 143,
+      "functionCount": 3,
+      "branchCount": 17,
+      "todoCount": 0,
+      "sha256": "9ea315c260fbc0ac56b5955d321b17e53a00826180f1a37544e1d80fd6dcb253"
+    },
+    "scripts/test-managed-run.js": {
+      "id": "legacy/scripts/test-managed-run.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 597,
+      "logicalStatements": 508,
+      "functionCount": 32,
+      "branchCount": 126,
+      "todoCount": 0,
+      "sha256": "0d3c5f36899b27acdf071f214739437036585b49ab837a295f79bf6ef03ec779"
+    },
+    "scripts/test-managed-stop-scope-live.js": {
+      "id": "legacy/scripts/test-managed-stop-scope-live.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 99,
+      "logicalStatements": 62,
+      "functionCount": 6,
+      "branchCount": 13,
+      "todoCount": 0,
+      "sha256": "18b4fc0a4b5c13b4bacbce13f7eb6e1677e94277c18228b055a0e55155a6cbdf"
+    },
+    "scripts/test-managed-temp.js": {
+      "id": "legacy/scripts/test-managed-temp.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 2043,
+      "logicalStatements": 1633,
+      "functionCount": 52,
+      "branchCount": 476,
+      "todoCount": 0,
+      "sha256": "1b6ccf1e2cffc26ce94e3ea9d5bec33e3175bc73191b7f5fff8f62a1087487c6"
+    },
+    "scripts/test-orca-setup.js": {
+      "id": "legacy/scripts/test-orca-setup.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 236,
+      "logicalStatements": 209,
+      "functionCount": 8,
+      "branchCount": 28,
+      "todoCount": 0,
+      "sha256": "317c00cfbf5a0c81c5feb56ed7a4f5e0b1d33d5c77b8a6ac8fdec519baf58f85"
+    },
+    "scripts/test-outcome-acceptance.js": {
+      "id": "legacy/scripts/test-outcome-acceptance.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 526,
+      "logicalStatements": 379,
+      "functionCount": 4,
+      "branchCount": 22,
+      "todoCount": 0,
+      "sha256": "850488fc4a435af47c7f36323105c1862f0dead97f04a1e2b5f63580fb8b307e"
+    },
+    "scripts/test-progressive-plan.js": {
+      "id": "legacy/scripts/test-progressive-plan.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 92,
+      "logicalStatements": 65,
+      "functionCount": 4,
+      "branchCount": 4,
+      "todoCount": 0,
+      "sha256": "88f97bb941f64eb9ae8198f61da9bfbdb2662594db6f44288eab9e849f5b7b2f"
+    },
+    "scripts/test-safe-config-write.js": {
+      "id": "legacy/scripts/test-safe-config-write.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 32,
+      "logicalStatements": 26,
+      "functionCount": 0,
+      "branchCount": 3,
+      "todoCount": 0,
+      "sha256": "516745e85e0f33cefb4a68cb19ad6bb7e97575e78f6f298f39b3f43eda72f8e7"
+    },
+    "scripts/test-skill-links.js": {
+      "id": "legacy/scripts/test-skill-links.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 52,
+      "logicalStatements": 28,
+      "functionCount": 1,
+      "branchCount": 0,
+      "todoCount": 0,
+      "sha256": "2e91d72c63381558f9c77ed5346f1e7680e436c24df6a9e5d11fda435fb86dc4"
+    },
+    "scripts/test-stockholm-preview.mjs": {
+      "id": "legacy/scripts/test-stockholm-preview.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 114,
+      "logicalStatements": 83,
+      "functionCount": 1,
+      "branchCount": 25,
+      "todoCount": 0,
+      "sha256": "04e934c0c280ad42a33b7f13af6f7e79383140ecb58c369d13a0ec44be4f7c66"
+    },
+    "scripts/test-stockholm-public.mjs": {
+      "id": "legacy/scripts/test-stockholm-public.mjs",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 200,
+      "logicalStatements": 111,
+      "functionCount": 3,
+      "branchCount": 55,
+      "todoCount": 0,
+      "sha256": "affdcf0327aa726e0394d5a8c2142b81f913b1c8fd80b61bea3f2559060fd683"
+    },
+    "scripts/test-storage-operation-hooks.js": {
+      "id": "legacy/scripts/test-storage-operation-hooks.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 65,
+      "logicalStatements": 61,
+      "functionCount": 1,
+      "branchCount": 13,
+      "todoCount": 0,
+      "sha256": "ecc703fadc5ad2e1e1ece74d8017ec5ee94746d11de3c9b2335858f8efecc5a6"
+    },
+    "scripts/test-storage-operation-registry.js": {
+      "id": "legacy/scripts/test-storage-operation-registry.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 421,
+      "logicalStatements": 331,
+      "functionCount": 12,
+      "branchCount": 91,
+      "todoCount": 0,
+      "sha256": "dda6b6b8edc8d654024a5659c2ee56b39c423b1ec8c0d879edca1c7368847a6a"
+    },
+    "scripts/test-storage-volume-live.js": {
+      "id": "legacy/scripts/test-storage-volume-live.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 106,
+      "logicalStatements": 83,
+      "functionCount": 6,
+      "branchCount": 29,
+      "todoCount": 0,
+      "sha256": "b0bc8fb45c072c0b506aba914e94bf63568a177fb1b98327edb0717b869cd9f8"
+    },
+    "scripts/test-storage-volume-registry.js": {
+      "id": "legacy/scripts/test-storage-volume-registry.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 211,
+      "logicalStatements": 153,
+      "functionCount": 6,
+      "branchCount": 50,
+      "todoCount": 0,
+      "sha256": "79436dd91529adf1f67270b4d368c0a2d0424e5d98a41089ef18e394509afb5b"
+    },
+    "scripts/test-subagent-trace.js": {
+      "id": "legacy/scripts/test-subagent-trace.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 482,
+      "logicalStatements": 251,
+      "functionCount": 28,
+      "branchCount": 47,
+      "todoCount": 0,
+      "sha256": "164e2e3c86f12604cd939fc63c39b6a0e592304de84fa6e53b33a07bbd8d14cd"
+    },
+    "scripts/test-sync-template.js": {
+      "id": "legacy/scripts/test-sync-template.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 180,
+      "logicalStatements": 145,
+      "functionCount": 8,
+      "branchCount": 8,
+      "todoCount": 0,
+      "sha256": "23a9449a082013ea8a3f9f4bcf5e2a4085fa7da074f039513bbaba4e78d1118c"
+    },
+    "scripts/test-transfer-allowlist.js": {
+      "id": "legacy/scripts/test-transfer-allowlist.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 30,
+      "logicalStatements": 16,
+      "functionCount": 1,
+      "branchCount": 6,
+      "todoCount": 0,
+      "sha256": "c9d35bb964037dd0bc1e6bafb731eda2bdfa9db902c819fa1fc83337a3bb8890"
+    },
+    "scripts/test-verify-check.js": {
+      "id": "legacy/scripts/test-verify-check.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 83,
+      "logicalStatements": 68,
+      "functionCount": 2,
+      "branchCount": 16,
+      "todoCount": 0,
+      "sha256": "28bf58ec352e39d9a106f784735bfb9d70818c214bd4ba97b6e43cc549f922a4"
+    },
+    "scripts/test-writing-editorial-review.js": {
+      "id": "legacy/scripts/test-writing-editorial-review.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 188,
+      "logicalStatements": 114,
+      "functionCount": 5,
+      "branchCount": 29,
+      "todoCount": 0,
+      "sha256": "22cf0534a98a9cdadb9342bbb146a926d6dc758b96084fff5388a60f93c24b82"
+    },
+    "scripts/test-writing-intent.js": {
+      "id": "legacy/scripts/test-writing-intent.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 371,
+      "logicalStatements": 159,
+      "functionCount": 3,
+      "branchCount": 19,
+      "todoCount": 0,
+      "sha256": "1d5643656daf9913ef3b00fc218a864d194db45413b95ec0c441e98497bc996f"
+    },
+    "scripts/test-writing-library-index.js": {
+      "id": "legacy/scripts/test-writing-library-index.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 75,
+      "logicalStatements": 63,
+      "functionCount": 2,
+      "branchCount": 4,
+      "todoCount": 0,
+      "sha256": "d278d97f90bcb10f70b8fb373aae6ab8f7d03d7b77cc25984a16f2977d6e9547"
+    },
+    "scripts/test-writing-library-provision.js": {
+      "id": "legacy/scripts/test-writing-library-provision.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 245,
+      "logicalStatements": 170,
+      "functionCount": 11,
+      "branchCount": 40,
+      "todoCount": 0,
+      "sha256": "71528083e0a48d9113beb040e83354b9dbc71d8747e88d7e2a0dc57cdbf3af0c"
+    },
+    "scripts/test-writing-library.js": {
+      "id": "legacy/scripts/test-writing-library.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 177,
+      "logicalStatements": 162,
+      "functionCount": 4,
+      "branchCount": 42,
+      "todoCount": 0,
+      "sha256": "cc6df6fa41b51457964922919e432dfadb0a10eafe92801b8b0cdbf57ec83953"
+    },
+    "scripts/test-writing-reading-plan.js": {
+      "id": "legacy/scripts/test-writing-reading-plan.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 154,
+      "logicalStatements": 124,
+      "functionCount": 2,
+      "branchCount": 68,
+      "todoCount": 0,
+      "sha256": "4f686e15c644b235359b1c91e9b100aeeb382ddf49da01ad344874e05d7ccfff"
+    },
+    "scripts/test-writing-references.js": {
+      "id": "legacy/scripts/test-writing-references.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 140,
+      "logicalStatements": 116,
+      "functionCount": 4,
+      "branchCount": 48,
+      "todoCount": 0,
+      "sha256": "322e688fa4c43725ac3c81c90f8591c0f5398d1b289b3ea9dadb1c9ccb6f2203"
+    },
+    "scripts/validate-agent-sot.js": {
+      "id": "legacy/scripts/validate-agent-sot.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 216,
+      "logicalStatements": 69,
+      "functionCount": 3,
+      "branchCount": 45,
+      "todoCount": 0,
+      "sha256": "3bed53495bbba72a6eae06ef6ae153aeea401243db4a2c22a4b3ec8301804886"
+    },
+    "scripts/validate-change-strategy.js": {
+      "id": "legacy/scripts/validate-change-strategy.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 17,
+      "logicalStatements": 12,
+      "functionCount": 1,
+      "branchCount": 3,
+      "todoCount": 0,
+      "sha256": "8dd1720a22a01881518a5bf599fb2f651dce2462f60c5c0df3a8d3deabc2167d"
+    },
+    "scripts/validate-codex-agents.js": {
+      "id": "legacy/scripts/validate-codex-agents.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 322,
+      "logicalStatements": 188,
+      "functionCount": 6,
+      "branchCount": 40,
+      "todoCount": 0,
+      "sha256": "9279b805c64fb0efa1b3b7b84e5fc01de7b2953f7387d2f3dbae2b4506287b86"
+    },
+    "scripts/validate-codex-skills.js": {
+      "id": "legacy/scripts/validate-codex-skills.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 178,
+      "logicalStatements": 94,
+      "functionCount": 9,
+      "branchCount": 28,
+      "todoCount": 0,
+      "sha256": "765378c74ee18a75a9f402a1f168d84177703c262f77e38a673e03bbc3de8c5f"
+    },
+    "scripts/validate-design-policy.js": {
+      "id": "legacy/scripts/validate-design-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 350,
+      "logicalStatements": 196,
+      "functionCount": 21,
+      "branchCount": 60,
+      "todoCount": 0,
+      "sha256": "d41401ded65709604e233af271a5585a120a3b0f7bedf23476f874a9ef3b404e"
+    },
+    "scripts/validate-lessons.js": {
+      "id": "legacy/scripts/validate-lessons.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 58,
+      "logicalStatements": 40,
+      "functionCount": 2,
+      "branchCount": 18,
+      "todoCount": 0,
+      "sha256": "106f65f6c36261a577b482cd11172f1cd090312983145300872ade421d3074d6"
+    },
+    "scripts/validate-production-standard.js": {
+      "id": "legacy/scripts/validate-production-standard.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 630,
+      "logicalStatements": 118,
+      "functionCount": 11,
+      "branchCount": 62,
+      "todoCount": 0,
+      "sha256": "f0bd51fc9393be4352fffbf026f4fbe11f88d42cc2fa8ef3f5fda822b01efd7a"
+    },
+    "scripts/validate-progressive-plan.js": {
+      "id": "legacy/scripts/validate-progressive-plan.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 17,
+      "logicalStatements": 12,
+      "functionCount": 1,
+      "branchCount": 2,
+      "todoCount": 0,
+      "sha256": "d8b712048f436794dcb516ea7e3512a07edb80e570f482a8c8f7a626420d2400"
+    },
+    "scripts/validate-spec-kit.js": {
+      "id": "legacy/scripts/validate-spec-kit.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 113,
+      "logicalStatements": 49,
+      "functionCount": 1,
+      "branchCount": 18,
+      "todoCount": 0,
+      "sha256": "4b322f7a13098adea6ec3745ab6d520f3dc33c4b0ae4bfc17cc33d0ed2ef5d46"
+    },
+    "scripts/validate-subagent-trace.js": {
+      "id": "legacy/scripts/validate-subagent-trace.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 65,
+      "logicalStatements": 42,
+      "functionCount": 2,
+      "branchCount": 14,
+      "todoCount": 0,
+      "sha256": "0ba07ef0c7e811d1b9293dff188cdbaa5bee8176b04ec17e0615979c13050b36"
+    },
+    "scripts/validate-text-policy.js": {
+      "id": "legacy/scripts/validate-text-policy.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 233,
+      "logicalStatements": 111,
+      "functionCount": 14,
+      "branchCount": 31,
+      "todoCount": 0,
+      "sha256": "8abb4b66cc2532c9204f42e20551469ba963fa1b72b65e22ce1dec52c3055393"
+    },
+    "scripts/validate-writing-references.js": {
+      "id": "legacy/scripts/validate-writing-references.js",
+      "triageStatus": "not-migrated",
+      "healthStatus": "connected",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 33,
+      "logicalStatements": 25,
+      "functionCount": 2,
+      "branchCount": 6,
+      "todoCount": 0,
+      "sha256": "4aeeba19f0fbcf8ea104dbf5563725f28106a3baf8086b9da1dedc8cd10aff11"
+    },
+    "scripts/writing-library.js": {
+      "id": "legacy/scripts/writing-library.js",
+      "triageStatus": "monolith",
+      "healthStatus": "monolith",
+      "isEntryPoint": false,
+      "isOrphan": false,
+      "isDuplicate": false,
+      "loc": 93,
+      "logicalStatements": 75,
+      "functionCount": 2,
+      "branchCount": 52,
+      "todoCount": 0,
+      "sha256": "4fcf2d4aeec29a17ea230480cd299682bfef16a5058ffc7d4f12a00cf0ebc64d"
+    }
+  },
+  "frozenErrors": [
+    {
+      "gate": "build-and-verify",
+      "message": "Missing or invalid contracts/perf-budget.contract.json"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/build-stockholm-preview.mjs\" (190 LOC, 118 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/capture-home-visual.mjs\" (103 LOC, 51 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-audience-media.mjs\" (113 LOC, 54 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-coaching-layout.mjs\" (197 LOC, 78 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-home-layout.mjs\" (196 LOC, 120 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-media-role-contract.mjs\" (147 LOC, 89 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-page-grid.mjs\" (103 LOC, 44 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-public-buffit.py\" (419 LOC, 164 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/check-transfer-allowlist.js\" (98 LOC, 69 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/code-intelligence-tools.js\" (422 LOC, 311 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-agent-policy.js\" (662 LOC, 31 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-delegation-report.js\" (249 LOC, 220 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-hooks.js\" (537 LOC, 381 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-route-task.js\" (478 LOC, 282 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-routing-cases-b.js\" (430 LOC, 54 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/codex-turn.js\" (73 LOC, 51 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/configure-codex-mcp.js\" (156 LOC, 110 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/landing-home-candidate.mjs\" (494 LOC, 329 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lesson-index.js\" (319 LOC, 226 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/change-strategy-policy.js\" (363 LOC, 231 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/code-intelligence-policy.js\" (230 LOC, 111 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-discovery-reroute.js\" (100 LOC, 63 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-request-context.js\" (98 LOC, 71 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-request-recovery.js\" (320 LOC, 244 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-route-intents.js\" (202 LOC, 83 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-route-summary.js\" (53 LOC, 9 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/codex-turn-policy.js\" (462 LOC, 381 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/external-worker-policy.js\" (52 LOC, 35 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-cache.js\" (857 LOC, 789 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-observation-worker.js\" (397 LOC, 326 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-process.js\" (379 LOC, 307 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-run-ownership.js\" (93 LOC, 61 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-run-profiles.js\" (99 LOC, 71 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-run-report.js\" (99 LOC, 86 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/managed-temp.js\" (1112 LOC, 938 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/outcome-acceptance.js\" (233 LOC, 190 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/progressive-plan.js\" (106 LOC, 63 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/safe-config-write.js\" (96 LOC, 71 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/setup-manifest.js\" (104 LOC, 78 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/storage-operation-hooks.js\" (112 LOC, 29 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/storage-operation-registry.js\" (572 LOC, 452 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/storage-volume-registry.js\" (398 LOC, 328 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/subagent-trace.js\" (646 LOC, 459 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/sync-manifest-reconcile.js\" (214 LOC, 144 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/sync-safe-copy.js\" (131 LOC, 94 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/sync-template-apply.js\" (118 LOC, 91 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/sync-template-core.js\" (245 LOC, 187 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/task-wave-handoff.js\" (615 LOC, 448 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/template-payload-policy.js\" (60 LOC, 28 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-editorial-review.js\" (332 LOC, 255 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-external-tool-policy.js\" (86 LOC, 57 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-intent.js\" (193 LOC, 38 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-library-index.js\" (292 LOC, 222 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-library-policy.js\" (37 LOC, 27 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-library-provision.js\" (298 LOC, 217 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-library-retrieve.js\" (285 LOC, 225 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-library-store.js\" (144 LOC, 106 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-reading-plan.js\" (150 LOC, 119 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-reference-policy.js\" (353 LOC, 245 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/lib/writing-route-policy.js\" (262 LOC, 185 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/managed-temp.js\" (650 LOC, 541 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/orca-setup.js\" (337 LOC, 259 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/progressive-status.js\" (319 LOC, 189 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/site-header-contract.mjs\" (149 LOC, 98 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/stockholm-public-core.mjs\" (754 LOC, 476 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/sync-all.js\" (71 LOC, 59 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/sync-template.js\" (188 LOC, 145 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-change-strategy.js\" (336 LOC, 208 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-agent-policy.js\" (509 LOC, 243 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-delegation-report.js\" (260 LOC, 198 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-hooks.js\" (1099 LOC, 837 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-request-recovery.js\" (358 LOC, 265 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-routing.js\" (766 LOC, 392 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-codex-workflows-live.js\" (129 LOC, 107 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-lesson-index.js\" (131 LOC, 75 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-managed-cache.js\" (597 LOC, 534 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-managed-run.js\" (597 LOC, 508 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-managed-temp.js\" (2043 LOC, 1633 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-orca-setup.js\" (236 LOC, 209 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-outcome-acceptance.js\" (526 LOC, 379 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-stockholm-preview.mjs\" (114 LOC, 83 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-stockholm-public.mjs\" (200 LOC, 111 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-storage-operation-registry.js\" (421 LOC, 331 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-storage-volume-live.js\" (106 LOC, 83 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-storage-volume-registry.js\" (211 LOC, 153 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-subagent-trace.js\" (482 LOC, 251 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-editorial-review.js\" (188 LOC, 114 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-intent.js\" (371 LOC, 159 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-library-provision.js\" (245 LOC, 170 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-library.js\" (177 LOC, 162 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-reading-plan.js\" (154 LOC, 124 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/test-writing-references.js\" (140 LOC, 116 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-agent-sot.js\" (216 LOC, 69 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-codex-agents.js\" (322 LOC, 188 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-codex-skills.js\" (178 LOC, 94 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-design-policy.js\" (350 LOC, 196 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-lessons.js\" (58 LOC, 40 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-production-standard.js\" (630 LOC, 118 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/validate-text-policy.js\" (233 LOC, 111 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    },
+    {
+      "gate": "no-new-spaghetti-or-orphan",
+      "message": "NEW_MONOLITH: \"scripts/writing-library.js\" (93 LOC, 75 stmts) — split into L1 Atom / L2 Molecule / L3 Organ instead of creating a monolith"
+    }
+  ]
+}

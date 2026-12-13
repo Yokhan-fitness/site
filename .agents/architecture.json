@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "project": "site",
+  "stack": "web-static-markdown",
+  "defaultViewport": "desktop",
+  "extractors": [
+    "markdown-components",
+    "html-links",
+    "ts-js-imports"
+  ],
+  "resourceDirs": [
+    "content/pages"
+  ],
+  "engineDirs": [
+    "scripts/build-stockholm-public.mjs",
+    "scripts/build-stockholm-preview.mjs"
+  ],
+  "customExtractors": []
+}

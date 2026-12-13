@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "1.2.0",
+  "mode": "global-hub",
+  "enabled": true,
+  "role": "local-only",
+  "langs": [
+    "ts"
+  ],
+  "sourceDirs": [
+    "scripts"
+  ],
+  "brownfield": {
+    "enabled": true,
+    "scanDirs": [
+      "scripts"
+    ]
+  },
+  "reviewsDir": "reviews",
+  "validateCommand": "node scripts/rails.mjs check --ratchet --fast"
+}

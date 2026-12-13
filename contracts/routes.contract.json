@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "baseUrl": "https://yokhan.xyz",
+  "routes": [
+    {
+      "id": "home",
+      "path": "/",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "coaching",
+      "path": "/coaching.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "programs",
+      "path": "/programs.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "training",
+      "path": "/training.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "nutrition",
+      "path": "/nutrition.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "app",
+      "path": "/app.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "guide",
+      "path": "/guide.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "about",
+      "path": "/about.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "start",
+      "path": "/start.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "ecosystem",
+      "path": "/ecosystem.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "links",
+      "path": "/links.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    },
+    {
+      "id": "coach-index",
+      "path": "/coach/index.html",
+      "status": "live-open",
+      "maxLatencyMs": 3000
+    }
+  ]
+}
