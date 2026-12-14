@@ -1,30 +1,30 @@
 {
-  "schemaVersion": 1,
-  "cacheDir": "~/.yokhan-cache",
-  "tools": {
-    "agent": {
-      "repo": "https://github.com/Yokhan-infra/agent-project-template.git",
-      "localSource": "../../Yokhan/infra/agent-project-template",
-      "ref": "v8.7.0",
-      "commit": "eb34c8cd5f6bcc9b1738539cf77246665ac7c63f"
-    },
-    "ds": {
-      "repo": "https://github.com/Yokhan-infra/design-system-template.git",
-      "localSource": "../../Yokhan/infra/design-system-template",
-      "ref": "v1.6.0",
-      "commit": "acd0292df064c4f8123bf78ed6dcdeb31da5bb1a"
-    },
-    "cds": {
-      "repo": "https://github.com/Yokhan-infra/code-design-system.git",
-      "localSource": "../../Yokhan/infra/code-design-system",
-      "ref": "v1.5.0",
-      "commit": "6b6bcd46e529d6df37ca70e90e24f5af94b4b9ed"
-    },
-    "codeLibrary": {
-      "repo": "https://github.com/Yokhan-infra/yokhan-code-library.git",
-      "localSource": "../../Yokhan/infra/yokhan-code-library",
-      "ref": "v1.2.0",
-      "commit": "82ce97bfcec754f2d69ee4198101f4f5b215fa8e"
-    }
-  }
+    "schemaVersion":  1,
+    "cacheDir":  "~/.yokhan-cache",
+    "tools":  {
+                  "agent":  {
+                                "repo":  "https://github.com/Yokhan-infra/agent-project-template.git",
+                                "localSource":  "../../Yokhan/infra/agent-project-template",
+                                "ref":  "v8.10.1",
+                                "commit":  "179970e5079ef1cb6a3d2502a2b342506d7749db"
+                            },
+                  "ds":  {
+                             "repo":  "https://github.com/Yokhan-infra/design-system-template.git",
+                             "localSource":  "../../Yokhan/infra/design-system-template",
+                             "ref":  "v1.8.2",
+                             "commit":  "6a42afb616893650236d138b3d08d7990dcdb731"
+                         },
+                  "cds":  {
+                              "repo":  "https://github.com/Yokhan-infra/code-design-system.git",
+                              "localSource":  "../../Yokhan/infra/code-design-system",
+                              "ref":  "v1.6.0",
+                              "commit":  "a1e273469817d9e378ad66675dfd4643be9a1bc1"
+                          },
+                  "codeLibrary":  {
+                                      "repo":  "https://github.com/Yokhan-infra/yokhan-code-library.git",
+                                      "localSource":  "../../Yokhan/infra/yokhan-code-library",
+                                      "ref":  "v1.2.0",
+                                      "commit":  "82ce97bfcec754f2d69ee4198101f4f5b215fa8e"
+                                  }
+              }
 }

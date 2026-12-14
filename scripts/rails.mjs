@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Self-contained Yokhan Project Rails Launcher (v8.7.0, zero external deps, zero LLM required).
+ * Self-contained Yokhan Project Rails Launcher (v8.10.1, zero external deps, zero LLM required).
  * Materializes exact Git-tagged tool releases from rails.lock.json into an immutable local cache
  * with supply-chain allowlist enforcement, SHA-256 cache integrity checks, and PID locking.
  *
@@ -12,6 +12,7 @@
  *   node scripts/rails.mjs ds <subcmd> [args...] [--local-dev] [--cache <dir>]
  *   node scripts/rails.mjs cds <subcmd> [args...] [--local-dev] [--cache <dir>]
  *   node scripts/rails.mjs blocks <list|search|add|check> [args...] [--dir <relDir>] [--force] [--json] [--local-dev] [--cache <dir>]
+ *   node scripts/rails.mjs assets <check|init|register|bump-style|queue> [args...] [--local-dev] [--cache <dir>]
  *   node scripts/rails.mjs check [--strict] [--fast] [--ratchet] [--local-dev] [--verify-cache] [--cache <dir>]
  *   node scripts/rails.mjs verify-live [--base-url <url>] [--url <url>] [--timeout <ms>] [--local-dev] [--json]
  *   node scripts/rails.mjs upgrade --tool <agent|ds|cds|codeLibrary> --to <tag> [--apply] [--strict] [--force] [--with-tests] [--cache <dir>]
@@ -1586,12 +1587,13 @@ const { cmd, flags } = parseArgs(process.argv.slice(2));
 const projectRoot = flags.root ? path.resolve(flags.root) : DEFAULT_ROOT;
 
 if (cmd === "help" || cmd === "--help" || cmd === "-h") {
-  console.log("Yokhan Project Rails Launcher (v8.7.0)");
-  console.log("Commands: status | studio | ui | code | ds | cds | blocks | check | verify-live | upgrade | doctor | clean-cache | diff | baseline | sync");
+  console.log("Yokhan Project Rails Launcher (v8.10.1)");
+  console.log("Commands: status | studio | ui | code | ds | cds | blocks | assets | check | verify-live | upgrade | doctor | clean-cache | diff | baseline | sync");
   console.log("  studio [--port 4173] [--host 127.0.0.1] [--tab overview|ui|code|reviews] [--local-dev]");
   console.log("  ds <subcmd> [args...]     — run pinned ds-cli.mjs command with --root awareness");
   console.log("  cds <subcmd> [args...]    — run pinned cds-cli.mjs command with --root awareness");
   console.log("  blocks <list|search|add|check> — browse, search, install & verify yokhan-code-library City-Blocks");
+  console.log("  assets <check|init|register|bump-style|queue> — audit, register & manage project media/content assets");
   console.log("  verify-live [--base-url <url>] [--url <url>] [--timeout <ms>] [--local-dev] [--json]");
   process.exit(0);
 }
@@ -1841,6 +1843,41 @@ try {
       : new Set(["", "help", "test", "init", "sync"]);
     const finalArgs = [...forwarded];
     const wantsHelp = finalArgs.includes("--help") || finalArgs.includes("-h");
+    if (!hasRootFlag && !wantsHelp && !skipAutoRoot.has(firstPos)) {
+      finalArgs.push("--root", effectiveRoot);
+    }
+    const r = spawnSync(process.execPath, [entry, ...finalArgs], { cwd: effectiveRoot, env, stdio: "inherit" });
+    process.exit(r.status ?? 1);
+  }
+
+  if (cmd === "assets") {
+    const { railsFlags, forwarded, hasRootFlag } = parsePassthroughArgs(process.argv.slice(3));
+    const effectiveRoot = railsFlags.root ? path.resolve(railsFlags.root) : projectRoot;
+    const effectiveCache = resolveCacheRoot(railsFlags.cache || flags.cache, lock);
+    const effectiveLocalDev = railsFlags.localDev || localDev;
+    if (!lock.tools.cds) {
+      console.error(
+        `[rails assets] Tool "cds" is not configured in rails.lock.json (${lockPath}).\n` +
+        `To use \`node scripts/rails.mjs assets <check|init|register|bump-style|queue>\`, add pinned "cds" (>= v1.6.0) via \`node ~/.yokhan-agent/scripts/tpl.mjs setup . --code auto\` or inspect \`.agents/content-manifest.json\` directly.`
+      );
+      process.exit(1);
+    }
+    const toolRes = resolveToolRelease("cds", lock.tools.cds, {
+      cacheRoot: effectiveCache,
+      projectRoot: effectiveRoot,
+      localDev: effectiveLocalDev,
+      verifyCache: true,
+    });
+    const entry = path.join(toolRes.dir, "engine", "cds-cli.mjs");
+    if (!fs.existsSync(entry)) {
+      console.error(`Missing CLI entry ${entry} in cds@${toolRes.ref}`);
+      process.exit(1);
+    }
+    const env = { ...process.env, YOKHAN_CDS_DIR: toolRes.dir };
+    const firstPos = forwarded.find((t) => !t.startsWith("-")) || "";
+    const skipAutoRoot = new Set(["", "help"]);
+    const finalArgs = ["assets", ...forwarded];
+    const wantsHelp = forwarded.includes("--help") || forwarded.includes("-h");
     if (!hasRootFlag && !wantsHelp && !skipAutoRoot.has(firstPos)) {
       finalArgs.push("--root", effectiveRoot);
     }
@@ -2263,7 +2300,7 @@ try {
     process.exit(failed === 0 ? 0 : 1);
   }
 
-  console.error(`Unknown rails command "${cmd}". Use: status | studio | ui | code | ds | cds | blocks | check | verify-live | upgrade | doctor | clean-cache | diff | baseline | sync`);
+  console.error(`Unknown rails command "${cmd}". Use: status | studio | ui | code | ds | cds | blocks | assets | check | verify-live | upgrade | doctor | clean-cache | diff | baseline | sync`);
   process.exit(1);
 } catch (err) {
   console.error(`[rails ${cmd}] ERROR: ${err.message}`);
